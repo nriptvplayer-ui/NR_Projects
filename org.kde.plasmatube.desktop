@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=NR Max Tube
+Name[pt_BR]=NR Max Tube
+Comment=Watch (YouTube) videos
+Comment[pt_BR]=Assista vídeos (YouTube)
+Exec=plasmatube
+Icon=org.kde.plasmatube
+Type=Application
+Terminal=false
+Categories=Qt;KDE;AudioVideo;Player;

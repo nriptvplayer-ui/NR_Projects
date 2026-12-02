@@ -1,0 +1,1180 @@
+# Translation for plasmatube.po to Euskara/Basque (eu).
+# Copyright (C) 2021-2026 This file is copyright:
+# This file is distributed under the same license as the plasmatube package.
+# SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+#
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2021, 2022, 2023, 2024, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmatube\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"PO-Revision-Date: 2026-01-04 12:47+0100\n"
+"Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
+"Language-Team: Basque <kde-i18n-eu@kde.org>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.12.0\n"
+
+#: api/invidious/invidiousapi.cpp:112 api/piped/pipedapi.cpp:107
+#: controllers/logincontroller.cpp:37
+#, kde-format
+msgid "Username or password is wrong."
+msgstr "Erabiltzaile-izena edo pasahitza gaizki dago."
+
+#: api/invidious/invidiousapi.cpp:397 api/peertube/peertubeapi.cpp:408
+#: api/piped/pipedapi.cpp:355
+#, kde-format
+msgid "Server returned no valid JSON."
+msgstr "Zerbitzariak balio ez duen JSON itzuli du."
+
+#: api/invidious/invidiousapi.cpp:406 api/peertube/peertubeapi.cpp:417
+#: api/piped/pipedapi.cpp:364
+#, kde-format
+msgid "Server returned the status code %1"
+msgstr "Zerbitzariak %1 egoera kodea itzuli du"
+
+#: controllers/logincontroller.cpp:40
+#, kde-format
+msgid "This instance has disabled the registration."
+msgstr "Instantzia honek erregistratzea ezgaitu du."
+
+#: controllers/videocontroller.cpp:71
+#, kde-format
+msgid "Playing video"
+msgstr "Bideoa jotzen"
+
+#: main.cpp:52
+#, kde-format
+msgid "PlasmaTube"
+msgstr "PlasmaTube"
+
+#: main.cpp:54
+#, kde-format
+msgid "YouTube client"
+msgstr "«YouTube»ren bezeroa"
+
+#: main.cpp:56
+#, kde-format
+msgid "© 2019-2025 Linus Jahn, 2019-2025 KDE Community"
+msgstr "© 2019-2025 Linus Jahn, 2019-2025 KDE komunitatea"
+
+#: main.cpp:57
+#, kde-format
+msgid "Linus Jahn"
+msgstr "Linus Jahn"
+
+#: main.cpp:57
+#, kde-format
+msgid "Creator"
+msgstr "Sortzailea"
+
+#: main.cpp:58
+#, kde-format
+msgid "Joshua Goins"
+msgstr "Joshua Goins"
+
+#: main.cpp:59
+#, kde-format
+msgid "Maintainer"
+msgstr "Mantentzailea"
+
+#: main.cpp:63
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Iñigo Salvador Azurmendi"
+
+#: main.cpp:63
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "xalba@ni.eus"
+
+#: models/peertubeinstancesmodel.cpp:32
+#, kde-format
+msgid "No server description provided."
+msgstr "Ez da zerbitzariaren deskribapenik ematen."
+
+#: models/videolistmodel.cpp:18 ui/components/Sidebar.qml:142
+#, kde-format
+msgid "Subscriptions"
+msgstr "Harpidetzak"
+
+#: models/videolistmodel.cpp:20
+#, kde-format
+msgctxt "@action:button All trending videos"
+msgid "All"
+msgstr "Dena"
+
+#: models/videolistmodel.cpp:22
+#, kde-format
+msgctxt "@action:button Trending gaming videos"
+msgid "Gaming"
+msgstr "Jokoak"
+
+#: models/videolistmodel.cpp:24
+#, kde-format
+msgctxt "@action:button Trending movie videos"
+msgid "Movies"
+msgstr "Filmak"
+
+#: models/videolistmodel.cpp:26
+#, kde-format
+msgctxt "@action:button Trending music videos"
+msgid "Music"
+msgstr "Musika"
+
+#: models/videolistmodel.cpp:28
+#, kde-format
+msgctxt "@action:button Trending news videos"
+msgid "News"
+msgstr "Albisteak"
+
+#: models/videolistmodel.cpp:30
+#, kde-format
+msgctxt "@action:button Video watch history"
+msgid "History"
+msgstr "Historia"
+
+#: models/videolistmodel.cpp:158
+#, kde-format
+msgid "Search results for \"%1\""
+msgstr "«%1» bilatzearen emaitzak"
+
+#: ui/android/ShareAction.qml:15 ui/android/ShareMenu.qml:15
+#: ui/components/ShareAction.qml:17 ui/components/ShareMenu.qml:15
+#, kde-format
+msgid "Share"
+msgstr "Partekatu"
+
+#: ui/android/ShareAction.qml:16 ui/components/ShareAction.qml:18
+#, kde-format
+msgid "Share the selected media"
+msgstr "Partekatu hautatutako hedabidea"
+
+#: ui/ChannelPage.qml:37 ui/FeedPage.qml:47 ui/PlaylistPage.qml:35
+#: ui/SearchPage.qml:160 ui/settings/NetworkProxyPage.qml:44
+#, kde-format
+msgid "Proxy Settings"
+msgstr "Ordezkariaren ezarpenak"
+
+#: ui/ChannelPage.qml:46
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Open in Browser"
+msgstr "Ireki arakatzailean"
+
+#: ui/ChannelPage.qml:151
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Videos"
+msgstr "Bideoak"
+
+#: ui/ChannelPage.qml:157
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Playlists"
+msgstr "Jotze-zerrendak"
+
+#: ui/ChannelPage.qml:188 ui/FeedPage.qml:59 ui/PlaylistPage.qml:55
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Videos"
+msgstr "Bideorik ez"
+
+#: ui/ChannelPage.qml:206 ui/Main.qml:251 ui/PlaylistsPage.qml:26
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Playlists"
+msgstr "Jotze-zerrendarik ez"
+
+#: ui/components/BottomNavBar.qml:70
+#, kde-format
+msgid "Videos"
+msgstr "Bideoak"
+
+#: ui/components/BottomNavBar.qml:82 ui/SearchPage.qml:16
+#, kde-format
+msgid "Search"
+msgstr "Bilatu"
+
+#: ui/components/BottomNavBar.qml:93 ui/videoplayer/VideoControls.qml:326
+#, kde-format
+msgid "Settings"
+msgstr "Ezarpenak"
+
+#: ui/components/BottomNavBar.qml:98 ui/components/Sidebar.qml:192
+#: ui/loginflow/WelcomePage.qml:84
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings"
+msgstr "Ezarpenak"
+
+#: ui/components/Comments.qml:97
+#, kde-format
+msgctxt "@action:button Load more comments"
+msgid "Load more"
+msgstr "Zamatu gehiago"
+
+#: ui/components/Comments.qml:104
+#, kde-format
+msgctxt "@info"
+msgid "No comments"
+msgstr "Iruzkinik gabe"
+
+#: ui/components/PlaylistGridItem.qml:53
+#, kde-format
+msgid "%1 video"
+msgid_plural "%1 videos"
+msgstr[0] "bideo %1"
+msgstr[1] "%1 bideo"
+
+#: ui/components/ShareDialog.qml:33
+#, kde-format
+msgid "Sharing failed"
+msgstr "Partekatzea huts egin du"
+
+#: ui/components/Sidebar.qml:127
+#, kde-format
+msgid "Trending"
+msgstr "Joera"
+
+#: ui/components/Sidebar.qml:157 ui/PlaylistsPage.qml:13
+#, kde-format
+msgid "Playlists"
+msgstr "Jotze-zerrendak"
+
+#: ui/components/Sidebar.qml:172
+#, kde-format
+msgid "History"
+msgstr "Historia"
+
+#: ui/components/Sidebar.qml:189
+#, kde-format
+msgctxt "@action:button Open settings dialog"
+msgid "Settings"
+msgstr "Ezarpenak"
+
+#: ui/components/SourceSwitcher.qml:53 ui/settings/SourcesPage.qml:63
+#, kde-format
+msgid "Invidious"
+msgstr "Invidious"
+
+#: ui/components/SourceSwitcher.qml:55 ui/settings/SourcesPage.qml:65
+#, kde-format
+msgid "PeerTube"
+msgstr "PeerTube"
+
+#: ui/components/SourceSwitcher.qml:57 ui/settings/SourcesPage.qml:67
+#, kde-format
+msgid "Piped"
+msgstr "Hodi bidez"
+
+#: ui/components/SourceSwitcher.qml:72
+#: ui/components/SourceSwitcherDialog.qml:28
+#, kde-format
+msgid "Switch Source"
+msgstr "Aldatu sorburua"
+
+#: ui/components/SourceSwitcherDialog.qml:55
+#, kde-format
+msgid "Add Source"
+msgstr "Gehitu sorburua"
+
+#: ui/components/SourceSwitcherDialog.qml:59
+#, kde-format
+msgid "Add a new video source"
+msgstr "Gehitu bideo sorburu berri bat"
+
+#: ui/components/SubscriptionButton.qml:61
+#, kde-format
+msgctxt ""
+"@action:button Unsubscribe to this channel, %1 is the sub count if provided"
+msgid "Unsubscribe%1"
+msgstr "Harpidetza kendu%1"
+
+#: ui/components/SubscriptionButton.qml:63
+#, kde-format
+msgctxt ""
+"@action:button Subscribe to this channel, %1 is the sub count if provided"
+msgid "Subscribe%1"
+msgstr "Harpidetu%1"
+
+#: ui/components/SubscriptionButton.qml:73
+#, kde-format
+msgid "Please log in to subscribe to channels."
+msgstr "Mesedez, saio-hasi kanaletan harpidetzeko."
+
+#: ui/components/VideoGridItem.qml:72
+#, kde-format
+msgctxt "Short label for a livestream that's live"
+msgid "Live"
+msgstr "Zuzenean"
+
+#: ui/components/VideoGridItem.qml:79
+#, kde-format
+msgctxt "Short label for a short video"
+msgid "Short"
+msgstr "Laburra"
+
+#: ui/components/VideoGridItem.qml:157 ui/components/VideoListItem.qml:148
+#, kde-format
+msgid "No views"
+msgstr "Ikustaldirik gabe"
+
+#: ui/components/VideoGridItem.qml:159 ui/components/VideoListItem.qml:150
+#: ui/videoplayer/VideoPlayer.qml:428
+#, kde-format
+msgid "%1 views"
+msgstr "%1 ikustaldi"
+
+#: ui/components/VideoGridItem.qml:162
+#, kde-format
+msgid "<i>live now</i>"
+msgstr "<i>orain zuzenean</i>"
+
+#: ui/components/VideoListItem.qml:160
+#, kde-format
+msgid " • %1"
+msgstr " • %1"
+
+#: ui/components/VideoMenu.qml:33
+#, kde-format
+msgid "Play Now"
+msgstr "Jo orain"
+
+#: ui/components/VideoMenu.qml:33
+#, kde-format
+msgid "Play"
+msgstr "Jo"
+
+#: ui/components/VideoMenu.qml:43
+#, kde-format
+msgid "Play Next"
+msgstr "Jo hurrengoa"
+
+#: ui/components/VideoMenu.qml:52
+#, kde-format
+msgid "Play in Picture-in-Picture"
+msgstr "Jo irudiz-irudi"
+
+#: ui/components/VideoMenu.qml:67
+#, kde-format
+msgid "Mark as Unwatched"
+msgstr "Markatu ikusi gabeko gisa"
+
+#: ui/components/VideoMenu.qml:67
+#, kde-format
+msgid "Mark as Watched"
+msgstr "Markatu ikusitako gisa"
+
+#: ui/components/VideoMenu.qml:81
+#, kde-format
+msgid "Add to Playlist…"
+msgstr "Gehitu jotze-zerrendara…"
+
+#: ui/components/VideoMenu.qml:88
+#, kde-format
+msgid "Remove from Playlist"
+msgstr "Kendu jotze-zerrendatik"
+
+#: ui/FeedPage.qml:34
+#, kde-format
+msgctxt "@info:status Network status"
+msgid "Failed to contact server: %1. Please check your proxy settings."
+msgstr ""
+"Zerbitzariarekin kontaktatzea huts egin du: %1. Mesedez, egiaztatu "
+"ordezkariaren zure ezarpenak."
+
+#: ui/loginflow/AddInvidiousPage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Invidious Source"
+msgstr "Gehitu «Invidious» sorburua"
+
+#: ui/loginflow/AddPeerTubePage.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Add PeerTube Source"
+msgstr "Gehitu «PeerTube» sorburua"
+
+#: ui/loginflow/AddPipedPage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Piped Source"
+msgstr "Gehitu hodi bidezko sorburua"
+
+#: ui/loginflow/InstancesPage.qml:42
+#, kde-format
+msgid "Search or enter URL…"
+msgstr "Bilatu edo sartu URLa…"
+
+#: ui/loginflow/InstancesPage.qml:57
+#, kde-format
+msgid "Custom Server"
+msgstr "Nurriko zerbitzaria"
+
+#: ui/loginflow/InstancesPage.qml:67
+#, kde-format
+msgid "Public Servers"
+msgstr "Zerbitzari publikoak"
+
+#: ui/loginflow/InstancesPage.qml:98
+#, kde-format
+msgid "No Public Servers"
+msgstr "Ez dago zerbitzari publikorik"
+
+#: ui/loginflow/InstancesPage.qml:99
+#, kde-format
+msgid "Enter a server URL manually in the search field."
+msgstr "Sartu zerbitzari baten URLa eskuz bilaketa eremuan."
+
+#: ui/loginflow/SelectSourcePage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Add a Video Source"
+msgstr "Gehitu bideo-sorburu bat"
+
+#: ui/loginflow/SelectSourcePage.qml:39
+#, kde-format
+msgid "Visit Website"
+msgstr "Bisitatu webgunea"
+
+#: ui/loginflow/SelectSourcePage.qml:62
+#, kde-format
+msgid "Add Invidious Source"
+msgstr "Gehitu «Invidious» sorburua"
+
+#: ui/loginflow/SelectSourcePage.qml:63 ui/loginflow/SelectSourcePage.qml:95
+#, kde-format
+msgid "Watch YouTube videos"
+msgstr "Ikusi YouTube-ko bideoak"
+
+#: ui/loginflow/SelectSourcePage.qml:78
+#, kde-format
+msgid "Add PeerTube Source"
+msgstr "Gehitu «PeerTube» sorburua"
+
+#: ui/loginflow/SelectSourcePage.qml:79
+#, kde-format
+msgid "Watch PeerTube videos"
+msgstr "Ikusi PeerTube-ko bideoak"
+
+#: ui/loginflow/SelectSourcePage.qml:94
+#, kde-format
+msgid "Add Piped Source"
+msgstr "Gehitu hodi bidezko sorburua"
+
+#: ui/loginflow/WelcomePage.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Welcome"
+msgstr "Ongi etorri"
+
+#: ui/loginflow/WelcomePage.qml:45
+#, kde-format
+msgctxt "@info"
+msgid "PlasmaTube"
+msgstr "PlasmaTube"
+
+#: ui/loginflow/WelcomePage.qml:54
+#, kde-format
+msgctxt "@info"
+msgid "Watch YouTube and PeerTube videos."
+msgstr "Ikusi YouTube-ko eta PeerTube-ko bideoak."
+
+#: ui/loginflow/WelcomePage.qml:68
+#, kde-format
+msgctxt "@action:button"
+msgid "Add a Video Source"
+msgstr "Gehitu bideo-sorburu bat"
+
+#: ui/loginflow/WelcomePage.qml:82
+#, kde-format
+msgctxt "@action:button Application settings"
+msgid "Settings"
+msgstr "Ezarpenak"
+
+#: ui/LoginPage.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Log in"
+msgstr "Saioa ireki"
+
+#: ui/LoginPage.qml:67
+#, kde-format
+msgid "Username"
+msgstr "Erabiltzaile-izena"
+
+#: ui/LoginPage.qml:81 ui/settings/NetworkProxyPage.qml:90
+#, kde-format
+msgid "Password"
+msgstr "Pasahitza"
+
+#: ui/LoginPage.qml:96
+#, kde-format
+msgid "Log in"
+msgstr "Saioa ireki"
+
+#: ui/LoginPage.qml:104
+#, kde-format
+msgid "Username must not be empty!"
+msgstr "Erabiltzaile-izena ez da hutsik egon behar!"
+
+#: ui/LoginPage.qml:109
+#, kde-format
+msgid "Password must not be empty!"
+msgstr "Pasahitza ez da hutsik egon behar!"
+
+#: ui/Main.qml:221
+#, kde-format
+msgctxt "@title"
+msgid "Add to Playlist"
+msgstr "Gehitu jotze-zerrendara"
+
+#: ui/PlaylistPage.qml:42
+#, kde-format
+msgctxt "@action:button Play the playlist"
+msgid "Play"
+msgstr "Jo"
+
+#: ui/SearchPage.qml:88
+#, kde-format
+msgid "Sort By:"
+msgstr "Sailkatu honen arabera:"
+
+#: ui/SearchPage.qml:92
+#, kde-format
+msgid "Rating"
+msgstr "Baloratzea"
+
+#: ui/SearchPage.qml:104
+#, kde-format
+msgid "Relevance"
+msgstr "Adierazgarritasuna"
+
+#: ui/SearchPage.qml:117
+#, kde-format
+msgid "Upload Date"
+msgstr "Zama-igotze data"
+
+#: ui/SearchPage.qml:129
+#, kde-format
+msgid "View Count"
+msgstr "Ikustaldi kopurua"
+
+#: ui/SearchPage.qml:175
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Results"
+msgstr "Emaitzarik ez"
+
+#: ui/settings/AccountCard.qml:22
+#, kde-format
+msgid "Currently logged in as %1."
+msgstr "Une honetan %1 erabiltzaile gisa saio-hasita."
+
+#: ui/settings/AccountCard.qml:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Log out"
+msgstr "Saioa-itxi"
+
+#: ui/settings/AccountCard.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Log in"
+msgstr "Saioa ireki"
+
+#: ui/settings/AccountCard.qml:45
+#, kde-format
+msgid "Subscribe to channels, keep track of watched videos and more."
+msgstr ""
+"Kanaletara harpidetu, eraman ikusitako bideoen erregistroa eta gehiago."
+
+#: ui/settings/BaseSourcePage.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Source"
+msgstr "Editatu sorburua"
+
+#: ui/settings/BaseSourcePage.qml:20
+#, kde-format
+msgid "Remove Source…"
+msgstr "Kendu sorburua…"
+
+#: ui/settings/BaseSourcePage.qml:21
+#, kde-format
+msgid "Cannot remove the only source."
+msgstr "Ezin da kendu dagoen sorburu bakarra."
+
+#: ui/settings/BaseSourcePage.qml:32
+#, kde-format
+msgctxt "@title"
+msgid "Remove Source"
+msgstr "Kendu sorburua"
+
+#: ui/settings/BaseSourcePage.qml:33
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to remove this source?"
+msgstr "Ziur zaude sorburu hori kendu nahi duzula?"
+
+#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsPage.qml:15
+#, kde-format
+msgid "General"
+msgstr "Orokorra"
+
+#: ui/settings/GeneralPage.qml:22
+#, kde-format
+msgid "Preferred Video Quality"
+msgstr "Bideo-kalitate hobetsia"
+
+#: ui/settings/GeneralPage.qml:23
+#, kde-format
+msgid ""
+"This selected quality will be used if available, otherwise the highest "
+"available quality is used."
+msgstr ""
+"Hautatutako kalitate hau erabiliko da, erabilgarri badago, bestela "
+"erabilgarri dagoen hurrengo kalitate handiena erabiliko da."
+
+#: ui/settings/GeneralPage.qml:29
+#, kde-format
+msgctxt "@info video resolution"
+msgid "2160p"
+msgstr "2160p"
+
+#: ui/settings/GeneralPage.qml:33
+#, kde-format
+msgctxt "@info video resolution"
+msgid "1440p"
+msgstr "1440p"
+
+#: ui/settings/GeneralPage.qml:37
+#, kde-format
+msgctxt "@info video resolution"
+msgid "1080p"
+msgstr "1080p"
+
+#: ui/settings/GeneralPage.qml:41
+#, kde-format
+msgctxt "@info video resolution"
+msgid "720p"
+msgstr "720p"
+
+#: ui/settings/GeneralPage.qml:45
+#, kde-format
+msgctxt "@info video resolution"
+msgid "480p"
+msgstr "480p"
+
+#: ui/settings/GeneralPage.qml:49
+#, kde-format
+msgctxt "@info video resolution"
+msgid "360p"
+msgstr "360p"
+
+#: ui/settings/GeneralPage.qml:53
+#, kde-format
+msgctxt "@info video resolution"
+msgid "240p"
+msgstr "240p"
+
+#: ui/settings/GeneralPage.qml:57
+#, kde-format
+msgctxt "@info video resolution"
+msgid "144p"
+msgstr "144p"
+
+#: ui/settings/GeneralPage.qml:75
+#, kde-format
+msgctxt "@option:check Hide short-form videos"
+msgid "Hide Shorts"
+msgstr "Ezkutatu laburrak"
+
+#: ui/settings/GeneralPage.qml:76
+#, kde-format
+msgid "Hide short-form videos designed for viewing on a mobile device."
+msgstr ""
+"Ezkutatu gailu mugikorretan ikusteko diseinatutako formatu laburreko bideoak."
+
+#: ui/settings/GeneralPage.qml:93
+#, kde-format
+msgctxt "@option:check"
+msgid "Check for sponsored segments"
+msgstr "Egiaztatu babesle dun segmenturik dagoen"
+
+#: ui/settings/GeneralPage.qml:94
+#, kde-format
+msgid ""
+"Show a notification when a community-submitted segment (typically a "
+"sponsorship) is in the video. This feature requires contacting a 3rd-party "
+"service."
+msgstr ""
+"Jakinarazpen bat erakutsi bideoan komunitateak bidalitako segmentu bat "
+"(babesletza bat izan ohi da) dagoenean. Ezaugarri honek hirugarrenen "
+"zerbitzu batekin harremanetan jartzea eskatzen du."
+
+#: ui/settings/GeneralPage.qml:111
+#, kde-format
+msgctxt "@option:check"
+msgid "Skip sponsored segments"
+msgstr "Babesle dun segmentuak saltatu"
+
+#: ui/settings/GeneralPage.qml:112
+#, kde-format
+msgid "Automatically skip sponsored segments in the video."
+msgstr "Bideoan babesle dun segmentuak automatikoki saihesten ditu."
+
+#: ui/settings/InvidiousSourcePage.qml:15 ui/settings/PeerTubeSourcePage.qml:11
+#: ui/settings/PipedSourcePage.qml:11
+#, kde-format
+msgid "Account"
+msgstr "Kontua"
+
+#: ui/settings/InvidiousSourcePage.qml:37
+#, kde-format
+msgid "Preferences"
+msgstr "Hobespenak"
+
+#: ui/settings/InvidiousSourcePage.qml:42
+#, kde-format
+msgid "Autoplay videos"
+msgstr "Bideoak automatikoki jotzea"
+
+#: ui/settings/InvidiousSourcePage.qml:43
+#, kde-format
+msgid ""
+"Whether to start playing videos immediately, or wait until the play button "
+"is pressed."
+msgstr ""
+"Bideoak berehala jotzen hasi, edo jotzeko botoia sakatu arte itxoin behar "
+"den."
+
+#: ui/settings/InvidiousSourcePage.qml:58
+#, kde-format
+msgid "Default Page"
+msgstr "Orri lehenetsia"
+
+#: ui/settings/InvidiousSourcePage.qml:59
+#, kde-format
+msgid "The first page to load when switching to this source."
+msgstr "Sorburu honetara aldatzean zamatu beharreko lehen orria."
+
+#: ui/settings/InvidiousSourcePage.qml:64
+#, kde-format
+msgctxt "@info Search page"
+msgid "Search"
+msgstr "Bilatu"
+
+#: ui/settings/InvidiousSourcePage.qml:68
+#, kde-format
+msgctxt "@info Trending page"
+msgid "Trending"
+msgstr "Joera"
+
+#: ui/settings/InvidiousSourcePage.qml:72
+#, kde-format
+msgctxt "@info Subscriptions page"
+msgid "Subscriptions"
+msgstr "Harpidetzak"
+
+#: ui/settings/InvidiousSourcePage.qml:76
+#, kde-format
+msgctxt "@info Playlists page"
+msgid "Playlists"
+msgstr "Jotze-zerrendak"
+
+#: ui/settings/NetworkProxyPage.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Network Proxy"
+msgstr "Sareko ordezkaria"
+
+#: ui/settings/NetworkProxyPage.qml:26
+#, kde-format
+msgid "System Default"
+msgstr "Sistemako lehenetsia"
+
+#: ui/settings/NetworkProxyPage.qml:36
+#, kde-format
+msgid "HTTP"
+msgstr "HTTP"
+
+#: ui/settings/NetworkProxyPage.qml:52
+#, kde-format
+msgid "Host"
+msgstr "Ostalaria"
+
+#: ui/settings/NetworkProxyPage.qml:63
+#, kde-format
+msgid "Port"
+msgstr "Ataka"
+
+#: ui/settings/NetworkProxyPage.qml:82
+#, kde-format
+msgid "User"
+msgstr "Erabiltzailea"
+
+#: ui/settings/NetworkProxyPage.qml:106
+#, kde-format
+msgid "Apply"
+msgstr "Aplikatu"
+
+#: ui/settings/SettingsPage.qml:21 ui/settings/SourcesPage.qml:17
+#, kde-format
+msgid "Sources"
+msgstr "Sorburuak"
+
+#: ui/settings/SettingsPage.qml:27
+#, kde-format
+msgid "Network Proxy"
+msgstr "Sareko ordezkaria"
+
+#: ui/settings/SettingsPage.qml:33
+#, kde-format
+msgid "About PlasmaTube"
+msgstr "«PlasmaTube»ri buruz"
+
+#: ui/settings/SettingsPage.qml:39
+#, kde-format
+msgid "About KDE"
+msgstr "KDEri buruz"
+
+#: ui/settings/SourcesPage.qml:21
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Source…"
+msgstr "Gehitu sorburua…"
+
+#: ui/SubscriptionListPage.qml:24
+#, kde-format
+msgctxt "@title:window List of subscribed channels"
+msgid "Subscribed Channels"
+msgstr "Harpidetutako kanalak"
+
+#: ui/SubscriptionListPage.qml:33
+#, kde-format
+msgid "Importing Completed"
+msgstr "Inportatzea osatu da"
+
+#: ui/SubscriptionListPage.qml:33
+#, kde-format
+msgid "Exporting Completed"
+msgstr "Esportatzea osatu da"
+
+#: ui/SubscriptionListPage.qml:36
+#, kde-format
+msgid "Imported %1 new subscription."
+msgid_plural "Imported %1 new subscriptions."
+msgstr[0] "Harpidetza berri %1 inportatu da."
+msgstr[1] "%1 harpidetza berri inportatu dira."
+
+#: ui/SubscriptionListPage.qml:38
+#, kde-format
+msgid "All imported channels were already subscribed to."
+msgstr "Inportatutako kanal guztietara harpidetzak zeuden dagoeneko."
+
+#: ui/SubscriptionListPage.qml:41
+#, kde-format
+msgid "Exported %1 subscription."
+msgid_plural "Exported %1 subscriptions."
+msgstr[0] "Harpidetza %1 esportatu da."
+msgstr[1] "%1 harpidetza esportatu dira."
+
+#: ui/SubscriptionListPage.qml:50
+#, kde-format
+msgctxt "@title:window Error while import/export"
+msgid "Error"
+msgstr "Errorea"
+
+#: ui/SubscriptionListPage.qml:58
+#, kde-format
+msgctxt "@action:button Import subscriptions"
+msgid "Import…"
+msgstr "Inportatu…"
+
+#: ui/SubscriptionListPage.qml:63
+#, kde-format
+msgctxt "@title:window Import the OPML file"
+msgid "Import OPML Subscriptions"
+msgstr "Inportatu OPML harpidetzak"
+
+#: ui/SubscriptionListPage.qml:64
+#, kde-format
+msgctxt "@action:button Import the OPML file"
+msgid "Import"
+msgstr "Inportatu"
+
+#: ui/SubscriptionListPage.qml:69
+#, kde-format
+msgctxt "@action:button Export subscriptions"
+msgid "Export…"
+msgstr "Esportatu…"
+
+#: ui/SubscriptionListPage.qml:74
+#, kde-format
+msgctxt "@title:window Export the OPML file"
+msgid "Export OPML Subscriptions"
+msgstr "Esportatu OPML harpidetzak"
+
+#: ui/SubscriptionListPage.qml:75
+#, kde-format
+msgctxt "@action:button Export the OPML file"
+msgid "Export"
+msgstr "Esportatu"
+
+#: ui/SubscriptionListPage.qml:102
+#, kde-format
+msgid "Importing…"
+msgstr "Inportatzen…"
+
+#: ui/SubscriptionListPage.qml:102
+#, kde-format
+msgid "Exporting…"
+msgstr "Esportatzen…"
+
+#: ui/SubscriptionListPage.qml:177
+#, kde-format
+msgid "No channels"
+msgstr "Kanalik gabe"
+
+#: ui/SubscriptionsPage.qml:12
+#, kde-format
+msgctxt "@action:button View subscribed channels"
+msgid "Subscribed Channels"
+msgstr "Harpidetutako kanalak"
+
+#: ui/TrendingPage.qml:15
+#, kde-format
+msgctxt "@title Trending videos"
+msgid "Trending"
+msgstr "Joera"
+
+#: ui/videoplayer/PictureInPictureVideo.qml:14
+#, kde-format
+msgid "Picture in Picture"
+msgstr "Irudiz-irudi"
+
+#: ui/videoplayer/VideoControls.qml:106
+#, kde-format
+msgctxt "@action:button"
+msgid "Video settings"
+msgstr "Bideo ezarpenak"
+
+#: ui/videoplayer/VideoControls.qml:139
+#, kde-format
+msgctxt "@action:button"
+msgid "Seek backward"
+msgstr "Bilatu atzerantz"
+
+#: ui/videoplayer/VideoControls.qml:181
+#, kde-format
+msgctxt "@action:button"
+msgid "Play"
+msgstr "Jo"
+
+#: ui/videoplayer/VideoControls.qml:226
+#, kde-format
+msgctxt "@action:button"
+msgid "Seek forward"
+msgstr "Bilatu aurrerantz"
+
+#: ui/videoplayer/VideoControls.qml:269
+#, kde-format
+msgctxt "@action:button"
+msgid "Fullscreen"
+msgstr "Pantaila-betea"
+
+#: ui/videoplayer/VideoControls.qml:296
+#, kde-format
+msgctxt "@action:button"
+msgid "Picture-in-picture"
+msgstr "Irudiz-irudi"
+
+#: ui/videoplayer/VideoPlayer.qml:112
+#, kde-format
+msgctxt "@action:button"
+msgid "Hide player"
+msgstr "Ezkutatu jotzailea"
+
+#: ui/videoplayer/VideoPlayer.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Add to Playlist…"
+msgstr "Gehitu jotze-zerrendara…"
+
+#: ui/videoplayer/VideoPlayer.qml:181
+#, kde-format
+msgctxt "@info"
+msgid "Error Loading Video"
+msgstr "Errorea bideoa zamatzean"
+
+#: ui/videoplayer/VideoPlayer.qml:186
+#, kde-format
+msgctxt "@action:button"
+msgid "Open in Browser"
+msgstr "Ireki arakatzailean"
+
+#: ui/videoplayer/VideoPlayer.qml:339
+#, kde-format
+msgid "Copy Video URL"
+msgstr "Kopiatu bideoaren URL"
+
+#: ui/videoplayer/VideoPlayer.qml:347
+#, kde-format
+msgid "Video Statistics"
+msgstr "Bideoaren estatistikak"
+
+#: ui/videoplayer/VideoPlayer.qml:436
+#, kde-format
+msgid "%1 Likes"
+msgstr "%1 atsegin"
+
+#: ui/videoplayer/VideoPlayer.qml:447
+#, kde-format
+msgctxt "@info"
+msgid "No description was set for this video."
+msgstr "Ez da bideo honetarako deskribapenik ezarri."
+
+#: ui/videoplayer/VideoPlayer.qml:487
+#, kde-format
+msgid "Comments"
+msgstr "Iruzkinak"
+
+#: ui/videoplayer/VideoPlayer.qml:518
+#, kde-format
+msgid "Recommended"
+msgstr "Gomendatuta"
+
+#: ui/videoplayer/VideoPlayer.qml:524
+#, kde-format
+msgctxt "@info"
+msgid "No recommended videos"
+msgstr "Ez dago gomendatutako bideorik"
+
+#: ui/videoplayer/VideoPlayer.qml:610
+#, kde-format
+msgid "The sponsored segment of the video has been skipped"
+msgstr "Babesle dun bideoaren segmentua saihestu egin da"
+
+#: ui/videoplayer/VideoPlayer.qml:618
+#, kde-format
+msgid "This segment of the video is sponsored"
+msgstr "Bideoaren segmentu hau babesle duna da"
+
+#: ui/videoplayer/VideoPlayer.qml:639
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip"
+msgstr "Saltatu"
+
+#: ui/videoplayer/VideoQueueView.qml:35
+#, kde-format
+msgid "Queue"
+msgstr "Ipini ilaran"
+
+#: ui/videoplayer/VideoQueueView.qml:44
+#, kde-format
+msgctxt "@action:button Clear playlist"
+msgid "Clear"
+msgstr "Hustu"
+
+#: ui/videoplayer/VideoQueueView.qml:81
+#, kde-format
+msgid "Loading…"
+msgstr "Zamatzen…"
+
+#~ msgid "Popular"
+#~ msgstr "Ezaguna"
+
+#~ msgid "Select a instance"
+#~ msgstr "Hautatu instantzia bat"
+
+#~ msgid "invidious.io"
+#~ msgstr "invidious.io"
+
+#~ msgid "No public instances found."
+#~ msgstr "Ez da instantzia publikorik aurkitu"
+
+#~ msgid "joinpeertube.org"
+#~ msgstr "joinpeertube.org"
+
+#~ msgid "pipedapi.kavin.rocks"
+#~ msgstr "pipedapi.kavin.rocks"
+
+#~ msgctxt "Add instance"
+#~ msgid "Add %1"
+#~ msgstr "Gehitu %1"
+
+#~ msgid "Welcome to PlasmaTube"
+#~ msgstr "Ongi etorri «PlasmaTube»ra"
+
+#~ msgid "PlasmaTube requires at least one video source."
+#~ msgstr "«PlasmaTube»k gutxienez bideo sorburu bat behar du."
+
+#~ msgid "%1 views • %2"
+#~ msgstr "%1 ikustaldi • %2"
+
+#~ msgid "© Linus Jahn"
+#~ msgstr "© Linus Jahn"
+
+#~ msgid "Sign in"
+#~ msgstr "Sinatu"
+
+#~ msgid "Successfully logged in!"
+#~ msgstr "Saioa ondo hasi da!"
+
+#~ msgctxt "@action:button"
+#~ msgid "Add Source"
+#~ msgstr "Gehitu sorburua"
+
+#~ msgid " • %1 views"
+#~ msgstr " • %1 ikustaldi"
+
+#~ msgid "Log in to an Invidious Account"
+#~ msgstr "Saioa ireki «Invidious» kontu batean"
+
+#~ msgid "Instance Url"
+#~ msgstr "Instantziaren URL"
+
+#~ msgid "Instance URL must not be empty!"
+#~ msgstr "Instantziaren URLa ez da hutsik egon behar!"
+
+#~ msgid "Instance"
+#~ msgstr "Instantzia"
+
+#~ msgid "Trending Gaming"
+#~ msgstr "Joerako Jokoak"
+
+#~ msgid "Trending Movies"
+#~ msgstr "Joerako Filmak"
+
+#~ msgid "Trending Music"
+#~ msgstr "Joerako Musika"
+
+#~ msgid "Trending News"
+#~ msgstr "Joerako Albisteak"
+
+#~ msgid ""
+#~ "Please visit the website to register with an invidious instance.\n"
+#~ "There is currently no API for registering."
+#~ msgstr ""
+#~ "Mesedez, bisita ezazu webgunea Invidious-en instantzia batekin "
+#~ "erregistratzeko.\n"
+#~ "Une honetan ez dago erregistratzeko APIrik."
+
+#~ msgid "Currently logged in as:"
+#~ msgstr "Une honetan honen gisa saio-hasita:"
+
+#~ msgid "Open Account Settings"
+#~ msgstr "Ireki kontuaren ezarpenak"
+
+#~ msgid "Restore"
+#~ msgstr "Lehengoratu"

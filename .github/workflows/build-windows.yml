@@ -1,0 +1,55 @@
+name: Build NR Max Tube (Windows)
+
+# Roda manualmente: aba "Actions" > "Build NR Max Tube (Windows)" > "Run workflow"
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 360
+    env:
+      CRAFT_ROOT: C:\CraftRoot
+    steps:
+      - name: Baixar o código do NR Max Tube
+        uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # Guarda o Craft entre execuções (a 2ª vez é bem mais rápida)
+      - name: Cache do Craft
+        uses: actions/cache@v4
+        with:
+          path: C:\CraftRoot
+          key: craft-${{ runner.os }}-v1
+          restore-keys: craft-${{ runner.os }}-
+
+      - name: Instalar o Craft
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "$env:CRAFT_ROOT\craft\craftenv.ps1")) {
+            git clone --depth 1 https://invent.kde.org/packaging/craft.git C:\craft-bootstrap
+            python C:\craft-bootstrap\setup\CraftBootstrap.py --prefix $env:CRAFT_ROOT
+          }
+
+      - name: Compilar e empacotar
+        shell: pwsh
+        run: |
+          . "$env:CRAFT_ROOT\craft\craftenv.ps1"
+          craft --install-deps libs/mpv libs/qt6/qtkeychain
+          craft --install-deps --src-dir "$env:GITHUB_WORKSPACE" plasmatube
+          craft --configure --compile --install --src-dir "$env:GITHUB_WORKSPACE" plasmatube
+          craft --package --src-dir "$env:GITHUB_WORKSPACE" plasmatube
+
+      - name: Anexar o resultado
+        uses: actions/upload-artifact@v4
+        with:
+          name: NRMaxTube-windows
+          path: |
+            C:\CraftRoot\tmp\*.7z
+            C:\CraftRoot\tmp\*.zip
+            C:\CraftRoot\tmp\*.exe
+            C:\CraftRoot\tmp\*.msi
+          if-no-files-found: warn

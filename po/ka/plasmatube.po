@@ -1,0 +1,1173 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the plasmatube package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmatube\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"PO-Revision-Date: 2025-12-25 03:31+0100\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+
+#: api/invidious/invidiousapi.cpp:112 api/piped/pipedapi.cpp:107
+#: controllers/logincontroller.cpp:37
+#, kde-format
+msgid "Username or password is wrong."
+msgstr "მომხმარებლის სახელი ან პაროლი არასწორია."
+
+#: api/invidious/invidiousapi.cpp:397 api/peertube/peertubeapi.cpp:408
+#: api/piped/pipedapi.cpp:355
+#, kde-format
+msgid "Server returned no valid JSON."
+msgstr "სერვერის დაბრუნებული JSON სწორი არაა."
+
+#: api/invidious/invidiousapi.cpp:406 api/peertube/peertubeapi.cpp:417
+#: api/piped/pipedapi.cpp:364
+#, kde-format
+msgid "Server returned the status code %1"
+msgstr "სერვერის დაბრუნებული სტატუსის კოდია %1"
+
+#: controllers/logincontroller.cpp:40
+#, kde-format
+msgid "This instance has disabled the registration."
+msgstr "გაშვებულმა ასლმა რეგისტრაცია გამორთო."
+
+#: controllers/videocontroller.cpp:71
+#, kde-format
+msgid "Playing video"
+msgstr "მიმდინარეობს ვიდეოს დაკვრა"
+
+#: main.cpp:52
+#, kde-format
+msgid "PlasmaTube"
+msgstr "PlasmaTube"
+
+#: main.cpp:54
+#, kde-format
+msgid "YouTube client"
+msgstr "YouTube-ის კლიენტი"
+
+#: main.cpp:56
+#, kde-format
+msgid "© 2019-2025 Linus Jahn, 2019-2025 KDE Community"
+msgstr "© 2019-2025 Linus Jahn, 2019-2025 KDE-ის საზოგადოება"
+
+#: main.cpp:57
+#, kde-format
+msgid "Linus Jahn"
+msgstr "ლინუს იანი"
+
+#: main.cpp:57
+#, kde-format
+msgid "Creator"
+msgstr "შემქმნელი"
+
+#: main.cpp:58
+#, kde-format
+msgid "Joshua Goins"
+msgstr "ჯოშუა გოინსი"
+
+#: main.cpp:59
+#, kde-format
+msgid "Maintainer"
+msgstr "წამყვანი პროგრამისტი"
+
+#: main.cpp:63
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Temuri Doghonadze"
+
+#: main.cpp:63
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "Temuri.doghonadze@gmail.com"
+
+#: models/peertubeinstancesmodel.cpp:32
+#, kde-format
+msgid "No server description provided."
+msgstr "სერვერის აღწერა მითითებული არაა."
+
+#: models/videolistmodel.cpp:18 ui/components/Sidebar.qml:142
+#, kde-format
+msgid "Subscriptions"
+msgstr "გამოწერები"
+
+#: models/videolistmodel.cpp:20
+#, kde-format
+msgctxt "@action:button All trending videos"
+msgid "All"
+msgstr "ყველა"
+
+#: models/videolistmodel.cpp:22
+#, kde-format
+msgctxt "@action:button Trending gaming videos"
+msgid "Gaming"
+msgstr "თამაშები"
+
+#: models/videolistmodel.cpp:24
+#, kde-format
+msgctxt "@action:button Trending movie videos"
+msgid "Movies"
+msgstr "ფილმები"
+
+#: models/videolistmodel.cpp:26
+#, kde-format
+msgctxt "@action:button Trending music videos"
+msgid "Music"
+msgstr "მუსიკა"
+
+#: models/videolistmodel.cpp:28
+#, kde-format
+msgctxt "@action:button Trending news videos"
+msgid "News"
+msgstr "სიახლეები"
+
+#: models/videolistmodel.cpp:30
+#, kde-format
+msgctxt "@action:button Video watch history"
+msgid "History"
+msgstr "ისტორია"
+
+#: models/videolistmodel.cpp:158
+#, kde-format
+msgid "Search results for \"%1\""
+msgstr "ძებნის შედეგები \"%1\"-სთვის"
+
+#: ui/android/ShareAction.qml:15 ui/android/ShareMenu.qml:15
+#: ui/components/ShareAction.qml:17 ui/components/ShareMenu.qml:15
+#, kde-format
+msgid "Share"
+msgstr "გაზიარება"
+
+#: ui/android/ShareAction.qml:16 ui/components/ShareAction.qml:18
+#, kde-format
+msgid "Share the selected media"
+msgstr "მონიშნული მედიის გაზიარება"
+
+#: ui/ChannelPage.qml:37 ui/FeedPage.qml:47 ui/PlaylistPage.qml:35
+#: ui/SearchPage.qml:160 ui/settings/NetworkProxyPage.qml:44
+#, kde-format
+msgid "Proxy Settings"
+msgstr "პროქსის მორგება"
+
+#: ui/ChannelPage.qml:46
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Open in Browser"
+msgstr "ბრაუზერში გახსნა"
+
+#: ui/ChannelPage.qml:151
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Videos"
+msgstr "ვიდეოები"
+
+#: ui/ChannelPage.qml:157
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Playlists"
+msgstr "დასაკრავი სიები"
+
+#: ui/ChannelPage.qml:188 ui/FeedPage.qml:59 ui/PlaylistPage.qml:55
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Videos"
+msgstr "ვიდეოების გარეშე"
+
+#: ui/ChannelPage.qml:206 ui/Main.qml:251 ui/PlaylistsPage.qml:26
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Playlists"
+msgstr "დასაკრავი სიების გარეშე"
+
+#: ui/components/BottomNavBar.qml:70
+#, kde-format
+msgid "Videos"
+msgstr "ვიდეო"
+
+#: ui/components/BottomNavBar.qml:82 ui/SearchPage.qml:16
+#, kde-format
+msgid "Search"
+msgstr "ძებნა"
+
+#: ui/components/BottomNavBar.qml:93 ui/videoplayer/VideoControls.qml:326
+#, kde-format
+msgid "Settings"
+msgstr "პარამეტრები"
+
+#: ui/components/BottomNavBar.qml:98 ui/components/Sidebar.qml:192
+#: ui/loginflow/WelcomePage.qml:84
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings"
+msgstr "მორგება"
+
+#: ui/components/Comments.qml:97
+#, kde-format
+msgctxt "@action:button Load more comments"
+msgid "Load more"
+msgstr "მეტის ჩატვირთვა"
+
+#: ui/components/Comments.qml:104
+#, kde-format
+msgctxt "@info"
+msgid "No comments"
+msgstr "კომენტარების გარეშე"
+
+#: ui/components/PlaylistGridItem.qml:53
+#, kde-format
+msgid "%1 video"
+msgid_plural "%1 videos"
+msgstr[0] "%1 ვიდეო"
+msgstr[1] "%1 ვიდეო"
+
+#: ui/components/ShareDialog.qml:33
+#, kde-format
+msgid "Sharing failed"
+msgstr "გაზიარების შეცდომა"
+
+#: ui/components/Sidebar.qml:127
+#, kde-format
+msgid "Trending"
+msgstr "ტრენდები"
+
+#: ui/components/Sidebar.qml:157 ui/PlaylistsPage.qml:13
+#, kde-format
+msgid "Playlists"
+msgstr "დასაკრავი სიები"
+
+#: ui/components/Sidebar.qml:172
+#, kde-format
+msgid "History"
+msgstr "ისტორია"
+
+#: ui/components/Sidebar.qml:189
+#, kde-format
+msgctxt "@action:button Open settings dialog"
+msgid "Settings"
+msgstr "მორგება"
+
+#: ui/components/SourceSwitcher.qml:53 ui/settings/SourcesPage.qml:63
+#, kde-format
+msgid "Invidious"
+msgstr "ცბიერი"
+
+#: ui/components/SourceSwitcher.qml:55 ui/settings/SourcesPage.qml:65
+#, kde-format
+msgid "PeerTube"
+msgstr "PeerTube"
+
+#: ui/components/SourceSwitcher.qml:57 ui/settings/SourcesPage.qml:67
+#, kde-format
+msgid "Piped"
+msgstr "გადმომისამართებული"
+
+#: ui/components/SourceSwitcher.qml:72
+#: ui/components/SourceSwitcherDialog.qml:28
+#, kde-format
+msgid "Switch Source"
+msgstr "წყაროს გადართვა"
+
+#: ui/components/SourceSwitcherDialog.qml:55
+#, kde-format
+msgid "Add Source"
+msgstr "წყაროს დამატება"
+
+#: ui/components/SourceSwitcherDialog.qml:59
+#, kde-format
+msgid "Add a new video source"
+msgstr "ახალი ვიდეოწყაროს დამატება"
+
+#: ui/components/SubscriptionButton.qml:61
+#, kde-format
+msgctxt ""
+"@action:button Unsubscribe to this channel, %1 is the sub count if provided"
+msgid "Unsubscribe%1"
+msgstr "გამოწერის გაუქმება %1"
+
+#: ui/components/SubscriptionButton.qml:63
+#, kde-format
+msgctxt ""
+"@action:button Subscribe to this channel, %1 is the sub count if provided"
+msgid "Subscribe%1"
+msgstr "გამოწერა %1"
+
+#: ui/components/SubscriptionButton.qml:73
+#, kde-format
+msgid "Please log in to subscribe to channels."
+msgstr "არხების გამოსაწერად საჭიროა სისტემაში შეხვიდეთ."
+
+#: ui/components/VideoGridItem.qml:72
+#, kde-format
+msgctxt "Short label for a livestream that's live"
+msgid "Live"
+msgstr "ცოცხალი"
+
+#: ui/components/VideoGridItem.qml:79
+#, kde-format
+msgctxt "Short label for a short video"
+msgid "Short"
+msgstr "მოკლე"
+
+#: ui/components/VideoGridItem.qml:157 ui/components/VideoListItem.qml:148
+#, kde-format
+msgid "No views"
+msgstr "ნახვების გარეშე"
+
+#: ui/components/VideoGridItem.qml:159 ui/components/VideoListItem.qml:150
+#: ui/videoplayer/VideoPlayer.qml:428
+#, kde-format
+msgid "%1 views"
+msgstr "%1 ნახვა"
+
+#: ui/components/VideoGridItem.qml:162
+#, kde-format
+msgid "<i>live now</i>"
+msgstr "<i>ცოცხლად ახლა</i>"
+
+#: ui/components/VideoListItem.qml:160
+#, kde-format
+msgid " • %1"
+msgstr " • %1"
+
+#: ui/components/VideoMenu.qml:33
+#, kde-format
+msgid "Play Now"
+msgstr "ახლავე დაკვრა"
+
+#: ui/components/VideoMenu.qml:33
+#, kde-format
+msgid "Play"
+msgstr "დაკვრა"
+
+#: ui/components/VideoMenu.qml:43
+#, kde-format
+msgid "Play Next"
+msgstr "შემდეგის დაკვრა"
+
+#: ui/components/VideoMenu.qml:52
+#, kde-format
+msgid "Play in Picture-in-Picture"
+msgstr "დაკვრა სურათი-სურათში"
+
+#: ui/components/VideoMenu.qml:67
+#, kde-format
+msgid "Mark as Unwatched"
+msgstr "უნახავად მონიშვნა"
+
+#: ui/components/VideoMenu.qml:67
+#, kde-format
+msgid "Mark as Watched"
+msgstr "ნანახად მონიშვნა"
+
+#: ui/components/VideoMenu.qml:81
+#, kde-format
+msgid "Add to Playlist…"
+msgstr "დასაკრავ სიაში დამატება…"
+
+#: ui/components/VideoMenu.qml:88
+#, kde-format
+msgid "Remove from Playlist"
+msgstr "დასაკრავი სიიდან წაშლა"
+
+#: ui/FeedPage.qml:34
+#, kde-format
+msgctxt "@info:status Network status"
+msgid "Failed to contact server: %1. Please check your proxy settings."
+msgstr ""
+"სერვერთან დაკავშირების შეცდომა: %1. შეამოწმეთ თქვენი პროქსის პარამეტრები."
+
+#: ui/loginflow/AddInvidiousPage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Invidious Source"
+msgstr "Invidious-ის წყაროს დამატება"
+
+#: ui/loginflow/AddPeerTubePage.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Add PeerTube Source"
+msgstr "PeerTube-ის წყაროს დამატება"
+
+#: ui/loginflow/AddPipedPage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Piped Source"
+msgstr "გადმოგზავნის წყაროს დამატება"
+
+#: ui/loginflow/InstancesPage.qml:42
+#, kde-format
+msgid "Search or enter URL…"
+msgstr "მოძებნეთ ან შეიყვანეთ URL…"
+
+#: ui/loginflow/InstancesPage.qml:57
+#, kde-format
+msgid "Custom Server"
+msgstr "ხელით მითითებული სერვერი"
+
+#: ui/loginflow/InstancesPage.qml:67
+#, kde-format
+msgid "Public Servers"
+msgstr "საჯარო სერვერები"
+
+#: ui/loginflow/InstancesPage.qml:98
+#, kde-format
+msgid "No Public Servers"
+msgstr "საჯარო სერვერების გარეშე"
+
+#: ui/loginflow/InstancesPage.qml:99
+#, kde-format
+msgid "Enter a server URL manually in the search field."
+msgstr "შეიყვანეთ სერვერის URL ხელით ძებნის ველში."
+
+#: ui/loginflow/SelectSourcePage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Add a Video Source"
+msgstr "ახალი ვიდეოწყაროს დამატება"
+
+#: ui/loginflow/SelectSourcePage.qml:39
+#, kde-format
+msgid "Visit Website"
+msgstr "საიტზე გადასვლა"
+
+#: ui/loginflow/SelectSourcePage.qml:62
+#, kde-format
+msgid "Add Invidious Source"
+msgstr "Invidious-ის წყაროს დამატება"
+
+#: ui/loginflow/SelectSourcePage.qml:63 ui/loginflow/SelectSourcePage.qml:95
+#, kde-format
+msgid "Watch YouTube videos"
+msgstr "უყურეთ ვიდეოებს YouTube-დან"
+
+#: ui/loginflow/SelectSourcePage.qml:78
+#, kde-format
+msgid "Add PeerTube Source"
+msgstr "PeerTube-ის წყაროს დამატება"
+
+#: ui/loginflow/SelectSourcePage.qml:79
+#, kde-format
+msgid "Watch PeerTube videos"
+msgstr "უყურეთ ვიდეოებს PeerTube-დან"
+
+#: ui/loginflow/SelectSourcePage.qml:94
+#, kde-format
+msgid "Add Piped Source"
+msgstr "გადმოგზავნის წყაროს დამატება"
+
+#: ui/loginflow/WelcomePage.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Welcome"
+msgstr "კეთილი იყოს თქვენი მობრძანება"
+
+#: ui/loginflow/WelcomePage.qml:45
+#, kde-format
+msgctxt "@info"
+msgid "PlasmaTube"
+msgstr "PlasmaTube"
+
+#: ui/loginflow/WelcomePage.qml:54
+#, kde-format
+msgctxt "@info"
+msgid "Watch YouTube and PeerTube videos."
+msgstr "უყურეთ ვიდეოებს YouTube-დან და PeerTube-დან."
+
+#: ui/loginflow/WelcomePage.qml:68
+#, kde-format
+msgctxt "@action:button"
+msgid "Add a Video Source"
+msgstr "ახალი ვიდეოწყაროს დამატება"
+
+#: ui/loginflow/WelcomePage.qml:82
+#, kde-format
+msgctxt "@action:button Application settings"
+msgid "Settings"
+msgstr "მორგება"
+
+#: ui/LoginPage.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Log in"
+msgstr "შესვლა"
+
+#: ui/LoginPage.qml:67
+#, kde-format
+msgid "Username"
+msgstr "მომხმარებლის სახელი"
+
+#: ui/LoginPage.qml:81 ui/settings/NetworkProxyPage.qml:90
+#, kde-format
+msgid "Password"
+msgstr "პაროლი"
+
+#: ui/LoginPage.qml:96
+#, kde-format
+msgid "Log in"
+msgstr "შესვლა"
+
+#: ui/LoginPage.qml:104
+#, kde-format
+msgid "Username must not be empty!"
+msgstr "მომხმარებლის სახელი ცარიელი არ შეიძლება იყოს!"
+
+#: ui/LoginPage.qml:109
+#, kde-format
+msgid "Password must not be empty!"
+msgstr "პაროლი ცარიელი არ შეიძლება, იყოს!"
+
+#: ui/Main.qml:221
+#, kde-format
+msgctxt "@title"
+msgid "Add to Playlist"
+msgstr "დასაკრავ სიაში დამატება"
+
+#: ui/PlaylistPage.qml:42
+#, kde-format
+msgctxt "@action:button Play the playlist"
+msgid "Play"
+msgstr "დაკვრა"
+
+#: ui/SearchPage.qml:88
+#, kde-format
+msgid "Sort By:"
+msgstr "სორტირება:"
+
+#: ui/SearchPage.qml:92
+#, kde-format
+msgid "Rating"
+msgstr "ხმის მიცემა"
+
+#: ui/SearchPage.qml:104
+#, kde-format
+msgid "Relevance"
+msgstr "შესაბამისობა"
+
+#: ui/SearchPage.qml:117
+#, kde-format
+msgid "Upload Date"
+msgstr "ატვირთვის თარიღი"
+
+#: ui/SearchPage.qml:129
+#, kde-format
+msgid "View Count"
+msgstr "ნახვების რაოდენობა"
+
+#: ui/SearchPage.qml:175
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Results"
+msgstr "შედეგების გარეშე"
+
+#: ui/settings/AccountCard.qml:22
+#, kde-format
+msgid "Currently logged in as %1."
+msgstr "ამჟამად შესული ბრძანდებით, როგორც %1."
+
+#: ui/settings/AccountCard.qml:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Log out"
+msgstr "გასვლა"
+
+#: ui/settings/AccountCard.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Log in"
+msgstr "შესვლა"
+
+#: ui/settings/AccountCard.qml:45
+#, kde-format
+msgid "Subscribe to channels, keep track of watched videos and more."
+msgstr "გამოიწერეთ არხები, ადევნეთ თვალყური ვიდეოებს და სხვ."
+
+#: ui/settings/BaseSourcePage.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Source"
+msgstr "წყაროს ჩასწორება"
+
+#: ui/settings/BaseSourcePage.qml:20
+#, kde-format
+msgid "Remove Source…"
+msgstr "წყაროს წაშლა…"
+
+#: ui/settings/BaseSourcePage.qml:21
+#, kde-format
+msgid "Cannot remove the only source."
+msgstr "ერთად-ერთი წყაროს წაშლა შეუძლებელია."
+
+#: ui/settings/BaseSourcePage.qml:32
+#, kde-format
+msgctxt "@title"
+msgid "Remove Source"
+msgstr "წყაროს წაშლა"
+
+#: ui/settings/BaseSourcePage.qml:33
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to remove this source?"
+msgstr "დარწმუნებული ბრძანდებით, რომ გნებავთ წაშალოთ ეს წყარო?"
+
+#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsPage.qml:15
+#, kde-format
+msgid "General"
+msgstr "ძირითადი"
+
+#: ui/settings/GeneralPage.qml:22
+#, kde-format
+msgid "Preferred Video Quality"
+msgstr "რჩეული ვიდეოს ხარისხი"
+
+#: ui/settings/GeneralPage.qml:23
+#, kde-format
+msgid ""
+"This selected quality will be used if available, otherwise the highest "
+"available quality is used."
+msgstr ""
+"ეს არჩეული ხარისხი გამოყენებული იქნება, თუ ხელმისაწვდომია. არადა, "
+"გამოყენებული იქნება შემდეგი უმაღლესი."
+
+#: ui/settings/GeneralPage.qml:29
+#, kde-format
+msgctxt "@info video resolution"
+msgid "2160p"
+msgstr "2160p"
+
+#: ui/settings/GeneralPage.qml:33
+#, kde-format
+msgctxt "@info video resolution"
+msgid "1440p"
+msgstr "1440p"
+
+#: ui/settings/GeneralPage.qml:37
+#, kde-format
+msgctxt "@info video resolution"
+msgid "1080p"
+msgstr "1080p"
+
+#: ui/settings/GeneralPage.qml:41
+#, kde-format
+msgctxt "@info video resolution"
+msgid "720p"
+msgstr "720p"
+
+#: ui/settings/GeneralPage.qml:45
+#, kde-format
+msgctxt "@info video resolution"
+msgid "480p"
+msgstr "480p"
+
+#: ui/settings/GeneralPage.qml:49
+#, kde-format
+msgctxt "@info video resolution"
+msgid "360p"
+msgstr "360p"
+
+#: ui/settings/GeneralPage.qml:53
+#, kde-format
+msgctxt "@info video resolution"
+msgid "240p"
+msgstr "240p"
+
+#: ui/settings/GeneralPage.qml:57
+#, kde-format
+msgctxt "@info video resolution"
+msgid "144p"
+msgstr "144p"
+
+#: ui/settings/GeneralPage.qml:75
+#, kde-format
+msgctxt "@option:check Hide short-form videos"
+msgid "Hide Shorts"
+msgstr "მოკლე ვიდეოების დამალვა"
+
+#: ui/settings/GeneralPage.qml:76
+#, kde-format
+msgid "Hide short-form videos designed for viewing on a mobile device."
+msgstr "მობილური მოწყობილობისთვის განკუთვნილი მოკლე ფორმის ვიდეოების დამალვა."
+
+#: ui/settings/GeneralPage.qml:93
+#, kde-format
+msgctxt "@option:check"
+msgid "Check for sponsored segments"
+msgstr "დასპონსორებული სეგმენტების შემოწმება"
+
+#: ui/settings/GeneralPage.qml:94
+#, kde-format
+msgid ""
+"Show a notification when a community-submitted segment (typically a "
+"sponsorship) is in the video. This feature requires contacting a 3rd-party "
+"service."
+msgstr ""
+"გაფრთხილება, როცა ვიდეოში საზოგადოების მიერ შემოწირული სეგმენტი (ჩვეულებრივ, "
+"დასპონსორება) არსებობს. ამ ფუნქციას მესამე პირების მიერ მოწოდებულ სერვისთან "
+"დაკავშირება სჭირდება."
+
+#: ui/settings/GeneralPage.qml:111
+#, kde-format
+msgctxt "@option:check"
+msgid "Skip sponsored segments"
+msgstr "დასპონსორებული სეგმენტების გამოტოვება"
+
+#: ui/settings/GeneralPage.qml:112
+#, kde-format
+msgid "Automatically skip sponsored segments in the video."
+msgstr "ავტომატურად გამოტოვებს დასპონსორებულ სეგმენტებს ვიდეოში."
+
+#: ui/settings/InvidiousSourcePage.qml:15 ui/settings/PeerTubeSourcePage.qml:11
+#: ui/settings/PipedSourcePage.qml:11
+#, kde-format
+msgid "Account"
+msgstr "ანგარიში"
+
+#: ui/settings/InvidiousSourcePage.qml:37
+#, kde-format
+msgid "Preferences"
+msgstr "მორგება"
+
+#: ui/settings/InvidiousSourcePage.qml:42
+#, kde-format
+msgid "Autoplay videos"
+msgstr "ვიდეოების ავტომატური დაკვრა"
+
+#: ui/settings/InvidiousSourcePage.qml:43
+#, kde-format
+msgid ""
+"Whether to start playing videos immediately, or wait until the play button "
+"is pressed."
+msgstr ""
+"დაიწყება ვიდეოების ავტომატური დაკვრა თუ დაველოდებით დაკვრის ღილაკზე დაჭერას."
+
+#: ui/settings/InvidiousSourcePage.qml:58
+#, kde-format
+msgid "Default Page"
+msgstr "ნაგულისხმევი გვერდი"
+
+#: ui/settings/InvidiousSourcePage.qml:59
+#, kde-format
+msgid "The first page to load when switching to this source."
+msgstr "პირველი გვერდი ჩასატვირთად ამ წყაროზე გადართვისას."
+
+#: ui/settings/InvidiousSourcePage.qml:64
+#, kde-format
+msgctxt "@info Search page"
+msgid "Search"
+msgstr "ძებნა"
+
+#: ui/settings/InvidiousSourcePage.qml:68
+#, kde-format
+msgctxt "@info Trending page"
+msgid "Trending"
+msgstr "ტრენდები"
+
+#: ui/settings/InvidiousSourcePage.qml:72
+#, kde-format
+msgctxt "@info Subscriptions page"
+msgid "Subscriptions"
+msgstr "გამოწერები"
+
+#: ui/settings/InvidiousSourcePage.qml:76
+#, kde-format
+msgctxt "@info Playlists page"
+msgid "Playlists"
+msgstr "დასაკრავი სიები"
+
+#: ui/settings/NetworkProxyPage.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Network Proxy"
+msgstr "ქსელის პროქსი"
+
+#: ui/settings/NetworkProxyPage.qml:26
+#, kde-format
+msgid "System Default"
+msgstr "სისტემის ნაგულისხმევი"
+
+#: ui/settings/NetworkProxyPage.qml:36
+#, kde-format
+msgid "HTTP"
+msgstr "HTTP"
+
+#: ui/settings/NetworkProxyPage.qml:52
+#, kde-format
+msgid "Host"
+msgstr "ჰოსტი"
+
+#: ui/settings/NetworkProxyPage.qml:63
+#, kde-format
+msgid "Port"
+msgstr "პორტი"
+
+#: ui/settings/NetworkProxyPage.qml:82
+#, kde-format
+msgid "User"
+msgstr "მომხმარებელი"
+
+#: ui/settings/NetworkProxyPage.qml:106
+#, kde-format
+msgid "Apply"
+msgstr "გადატარება"
+
+#: ui/settings/SettingsPage.qml:21 ui/settings/SourcesPage.qml:17
+#, kde-format
+msgid "Sources"
+msgstr "წყაროები"
+
+#: ui/settings/SettingsPage.qml:27
+#, kde-format
+msgid "Network Proxy"
+msgstr "ქსელის პროქსი"
+
+#: ui/settings/SettingsPage.qml:33
+#, kde-format
+msgid "About PlasmaTube"
+msgstr "PlasmaTube-ის შესახებ"
+
+#: ui/settings/SettingsPage.qml:39
+#, kde-format
+msgid "About KDE"
+msgstr "KDE-ს შესახებ"
+
+#: ui/settings/SourcesPage.qml:21
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Source…"
+msgstr "წყაროს დამატება…"
+
+#: ui/SubscriptionListPage.qml:24
+#, kde-format
+msgctxt "@title:window List of subscribed channels"
+msgid "Subscribed Channels"
+msgstr "გამოწერილი არხები"
+
+#: ui/SubscriptionListPage.qml:33
+#, kde-format
+msgid "Importing Completed"
+msgstr "შემოტანა დასრულდა"
+
+#: ui/SubscriptionListPage.qml:33
+#, kde-format
+msgid "Exporting Completed"
+msgstr "გატანა დასრულდა"
+
+#: ui/SubscriptionListPage.qml:36
+#, kde-format
+msgid "Imported %1 new subscription."
+msgid_plural "Imported %1 new subscriptions."
+msgstr[0] "შემოტანილია %1 ახალი გამოწერა."
+msgstr[1] "შემოტანილია %1 ახალი გამოწერა."
+
+#: ui/SubscriptionListPage.qml:38
+#, kde-format
+msgid "All imported channels were already subscribed to."
+msgstr "ყველა შემოტანილი არხი უკვე გამოწერილი იყო."
+
+#: ui/SubscriptionListPage.qml:41
+#, kde-format
+msgid "Exported %1 subscription."
+msgid_plural "Exported %1 subscriptions."
+msgstr[0] "გატანილია %1 გამოწერა."
+msgstr[1] "გატანილია %1 გამოწერა."
+
+#: ui/SubscriptionListPage.qml:50
+#, kde-format
+msgctxt "@title:window Error while import/export"
+msgid "Error"
+msgstr "შეცდომა"
+
+#: ui/SubscriptionListPage.qml:58
+#, kde-format
+msgctxt "@action:button Import subscriptions"
+msgid "Import…"
+msgstr "შემოტანა…"
+
+#: ui/SubscriptionListPage.qml:63
+#, kde-format
+msgctxt "@title:window Import the OPML file"
+msgid "Import OPML Subscriptions"
+msgstr "OPML გამოწერების შემოტანა"
+
+#: ui/SubscriptionListPage.qml:64
+#, kde-format
+msgctxt "@action:button Import the OPML file"
+msgid "Import"
+msgstr "შემოტანა"
+
+#: ui/SubscriptionListPage.qml:69
+#, kde-format
+msgctxt "@action:button Export subscriptions"
+msgid "Export…"
+msgstr "გატანა…"
+
+#: ui/SubscriptionListPage.qml:74
+#, kde-format
+msgctxt "@title:window Export the OPML file"
+msgid "Export OPML Subscriptions"
+msgstr "OPML გამოწერების გატანა"
+
+#: ui/SubscriptionListPage.qml:75
+#, kde-format
+msgctxt "@action:button Export the OPML file"
+msgid "Export"
+msgstr "გატანა"
+
+#: ui/SubscriptionListPage.qml:102
+#, kde-format
+msgid "Importing…"
+msgstr "შემოტანა…"
+
+#: ui/SubscriptionListPage.qml:102
+#, kde-format
+msgid "Exporting…"
+msgstr "გატანა…"
+
+#: ui/SubscriptionListPage.qml:177
+#, kde-format
+msgid "No channels"
+msgstr "არხების გარეშე"
+
+#: ui/SubscriptionsPage.qml:12
+#, kde-format
+msgctxt "@action:button View subscribed channels"
+msgid "Subscribed Channels"
+msgstr "გამოწერილი არხები"
+
+#: ui/TrendingPage.qml:15
+#, kde-format
+msgctxt "@title Trending videos"
+msgid "Trending"
+msgstr "ტრენდები"
+
+#: ui/videoplayer/PictureInPictureVideo.qml:14
+#, kde-format
+msgid "Picture in Picture"
+msgstr "სურათი სურათში"
+
+#: ui/videoplayer/VideoControls.qml:106
+#, kde-format
+msgctxt "@action:button"
+msgid "Video settings"
+msgstr "ვიდეოს პარამეტრები"
+
+#: ui/videoplayer/VideoControls.qml:139
+#, kde-format
+msgctxt "@action:button"
+msgid "Seek backward"
+msgstr "უკან გადახვევა"
+
+#: ui/videoplayer/VideoControls.qml:181
+#, kde-format
+msgctxt "@action:button"
+msgid "Play"
+msgstr "დაკვრა"
+
+#: ui/videoplayer/VideoControls.qml:226
+#, kde-format
+msgctxt "@action:button"
+msgid "Seek forward"
+msgstr "წინ გადახვევა"
+
+#: ui/videoplayer/VideoControls.qml:269
+#, kde-format
+msgctxt "@action:button"
+msgid "Fullscreen"
+msgstr "მთელს ეკრანზე"
+
+#: ui/videoplayer/VideoControls.qml:296
+#, kde-format
+msgctxt "@action:button"
+msgid "Picture-in-picture"
+msgstr "სურათი სურათში"
+
+#: ui/videoplayer/VideoPlayer.qml:112
+#, kde-format
+msgctxt "@action:button"
+msgid "Hide player"
+msgstr "მოთამაშის დამალვა"
+
+#: ui/videoplayer/VideoPlayer.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Add to Playlist…"
+msgstr "დასაკრავ სიაში დამატება…"
+
+#: ui/videoplayer/VideoPlayer.qml:181
+#, kde-format
+msgctxt "@info"
+msgid "Error Loading Video"
+msgstr "ვიდეოს ჩატვირთვის შეცდომა"
+
+#: ui/videoplayer/VideoPlayer.qml:186
+#, kde-format
+msgctxt "@action:button"
+msgid "Open in Browser"
+msgstr "ბრაუზერში გახსნა"
+
+#: ui/videoplayer/VideoPlayer.qml:339
+#, kde-format
+msgid "Copy Video URL"
+msgstr "ვიდეოს URL-ის დაკოპირება"
+
+#: ui/videoplayer/VideoPlayer.qml:347
+#, kde-format
+msgid "Video Statistics"
+msgstr "ვიდეოს სტატისტიკა"
+
+#: ui/videoplayer/VideoPlayer.qml:436
+#, kde-format
+msgid "%1 Likes"
+msgstr "%1 მოწონება"
+
+#: ui/videoplayer/VideoPlayer.qml:447
+#, kde-format
+msgctxt "@info"
+msgid "No description was set for this video."
+msgstr "ამ ვიდეოსთვის აღწერა დაყენებული არაა."
+
+#: ui/videoplayer/VideoPlayer.qml:487
+#, kde-format
+msgid "Comments"
+msgstr "კომენტარები"
+
+#: ui/videoplayer/VideoPlayer.qml:518
+#, kde-format
+msgid "Recommended"
+msgstr "რეკომენდებულია"
+
+#: ui/videoplayer/VideoPlayer.qml:524
+#, kde-format
+msgctxt "@info"
+msgid "No recommended videos"
+msgstr "რეკომენდებული ვიდეოების გარეშე"
+
+#: ui/videoplayer/VideoPlayer.qml:610
+#, kde-format
+msgid "The sponsored segment of the video has been skipped"
+msgstr "ვიდეოს დასპონსორებული ნაწილი გამოტოვებულია"
+
+#: ui/videoplayer/VideoPlayer.qml:618
+#, kde-format
+msgid "This segment of the video is sponsored"
+msgstr "ვიდეო ეს ნაწილი დასპონსორებულია"
+
+#: ui/videoplayer/VideoPlayer.qml:639
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip"
+msgstr "გამოტოვება"
+
+#: ui/videoplayer/VideoQueueView.qml:35
+#, kde-format
+msgid "Queue"
+msgstr "რიგი"
+
+#: ui/videoplayer/VideoQueueView.qml:44
+#, kde-format
+msgctxt "@action:button Clear playlist"
+msgid "Clear"
+msgstr "გასუფთავება"
+
+#: ui/videoplayer/VideoQueueView.qml:81
+#, kde-format
+msgid "Loading…"
+msgstr "ჩატვირთვა…"
+
+#~ msgid "Popular"
+#~ msgstr "პოპულარული"
+
+#~ msgid "Select a instance"
+#~ msgstr "აირჩიეთ ეგზემპლარი"
+
+#~ msgid "invidious.io"
+#~ msgstr "invidious.io"
+
+#~ msgid "No public instances found."
+#~ msgstr "საჯარო გაშვებული ასლი ვერ ვიპოვე."
+
+#~ msgid "joinpeertube.org"
+#~ msgstr "joinpeertube.org"
+
+#~ msgid "pipedapi.kavin.rocks"
+#~ msgstr "pipedapi.kavin.rocks"
+
+#~ msgctxt "Add instance"
+#~ msgid "Add %1"
+#~ msgstr "%1-ის დამატება"
+
+#~ msgid "Welcome to PlasmaTube"
+#~ msgstr "მოგესალმებათ PlasmaTube"
+
+#~ msgid "PlasmaTube requires at least one video source."
+#~ msgstr "PlasmaTube-ს, სულ ცოტა, ერთი ვიდეოს წყარო სჭირდება."
+
+#~ msgid "%1 views • %2"
+#~ msgstr "%1 ნახვა • %2"
+
+#~ msgid "© Linus Jahn"
+#~ msgstr "© ლინუს იანი"
+
+#~ msgid "Sign in"
+#~ msgstr "შესვლა"
+
+#~ msgid "Successfully logged in!"
+#~ msgstr "წარმატებით შეხვედით!"
+
+#~ msgctxt "@action:button"
+#~ msgid "Add Source"
+#~ msgstr "წყაროს დამატება"
+
+#~ msgid " • %1 views"
+#~ msgstr " • %1 ნახვა"
+
+#~ msgid "Log in to an Invidious Account"
+#~ msgstr "შედით საეჭვო ანგარიშში"
+
+#~ msgid "Instance Url"
+#~ msgstr "გაშვებული ასლის URL"
+
+#~ msgid "Instance URL must not be empty!"
+#~ msgstr "გაშვებული ასლის ბმული ცარიელი არ შეიძლება იყოს!"
+
+#~ msgid "Instance"
+#~ msgstr "გაშვებული ასლი"
+
+#~ msgid "Trending Gaming"
+#~ msgstr "ტრენდები თამაშებში"
+
+#~ msgid "Trending Movies"
+#~ msgstr "ტრენდები ფილმებში"
+
+#~ msgid "Trending Music"
+#~ msgstr "ტრენდები მუსიკაში"
+
+#~ msgid "Trending News"
+#~ msgstr "ტრენდები სიახლეებში"
+
+#~ msgid ""
+#~ "Please visit the website to register with an invidious instance.\n"
+#~ "There is currently no API for registering."
+#~ msgstr ""
+#~ "ინდივიდუალური ასლისთვის საჭიროა ვებგვერდზე რეგისტრაცია.\n"
+#~ "რეგისტრაციის API ამჟამად არ არსებობს."
+
+#~ msgid "Currently logged in as:"
+#~ msgstr "ამჟამად შესული ბრძანდებით, როგორც:"
+
+#~ msgid "Open Account Settings"
+#~ msgstr "ანგარიშის პარამეტრების გახსნა"
+
+#~ msgid "Restore"
+#~ msgstr "აღდგენა"

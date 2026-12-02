@@ -1,0 +1,1174 @@
+# Copyright (C) 2021 This file is copyright:
+# This file is distributed under the same license as the plasmatube package.
+#
+# SPDX-FileCopyrightText: 2021, 2022, 2023, 2024, 2025, 2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmatube\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"PO-Revision-Date: 2026-01-23 20:37+0100\n"
+"Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
+"Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.1\n"
+
+#: api/invidious/invidiousapi.cpp:112 api/piped/pipedapi.cpp:107
+#: controllers/logincontroller.cpp:37
+#, kde-format
+msgid "Username or password is wrong."
+msgstr "Användarnamn eller lösenord är felaktigt."
+
+#: api/invidious/invidiousapi.cpp:397 api/peertube/peertubeapi.cpp:408
+#: api/piped/pipedapi.cpp:355
+#, kde-format
+msgid "Server returned no valid JSON."
+msgstr "Servern returnerade inte giltig JSON."
+
+#: api/invidious/invidiousapi.cpp:406 api/peertube/peertubeapi.cpp:417
+#: api/piped/pipedapi.cpp:364
+#, kde-format
+msgid "Server returned the status code %1"
+msgstr "Servern returnerade statuskod %1"
+
+#: controllers/logincontroller.cpp:40
+#, kde-format
+msgid "This instance has disabled the registration."
+msgstr "Instansen har inaktiverat registrering."
+
+#: controllers/videocontroller.cpp:71
+#, kde-format
+msgid "Playing video"
+msgstr "Spelar video"
+
+#: main.cpp:52
+#, kde-format
+msgid "PlasmaTube"
+msgstr "PlasmaTube"
+
+#: main.cpp:54
+#, kde-format
+msgid "YouTube client"
+msgstr "YouTube-klient"
+
+#: main.cpp:56
+#, kde-format
+msgid "© 2019-2025 Linus Jahn, 2019-2025 KDE Community"
+msgstr "© 2019-2025 Linus Jahn, 2019-2025 KDE-gemenskapen"
+
+#: main.cpp:57
+#, kde-format
+msgid "Linus Jahn"
+msgstr "Linus Jahn"
+
+#: main.cpp:57
+#, kde-format
+msgid "Creator"
+msgstr "Skapare"
+
+#: main.cpp:58
+#, kde-format
+msgid "Joshua Goins"
+msgstr "Joshua Goins"
+
+#: main.cpp:59
+#, kde-format
+msgid "Maintainer"
+msgstr "Underhåll"
+
+#: main.cpp:63
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Stefan Asserhäll"
+
+#: main.cpp:63
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "stefan.asserhall@gmail.com"
+
+#: models/peertubeinstancesmodel.cpp:32
+#, kde-format
+msgid "No server description provided."
+msgstr "Ingen serverbeskrivning angiven."
+
+#: models/videolistmodel.cpp:18 ui/components/Sidebar.qml:142
+#, kde-format
+msgid "Subscriptions"
+msgstr "Prenumerationer"
+
+#: models/videolistmodel.cpp:20
+#, kde-format
+msgctxt "@action:button All trending videos"
+msgid "All"
+msgstr "Alla"
+
+#: models/videolistmodel.cpp:22
+#, kde-format
+msgctxt "@action:button Trending gaming videos"
+msgid "Gaming"
+msgstr "Spel"
+
+#: models/videolistmodel.cpp:24
+#, kde-format
+msgctxt "@action:button Trending movie videos"
+msgid "Movies"
+msgstr "Filmer"
+
+#: models/videolistmodel.cpp:26
+#, kde-format
+msgctxt "@action:button Trending music videos"
+msgid "Music"
+msgstr "Musik"
+
+#: models/videolistmodel.cpp:28
+#, kde-format
+msgctxt "@action:button Trending news videos"
+msgid "News"
+msgstr "Nyheter"
+
+#: models/videolistmodel.cpp:30
+#, kde-format
+msgctxt "@action:button Video watch history"
+msgid "History"
+msgstr "Historik"
+
+#: models/videolistmodel.cpp:158
+#, kde-format
+msgid "Search results for \"%1\""
+msgstr "Sökresultat för \"%1\""
+
+#: ui/android/ShareAction.qml:15 ui/android/ShareMenu.qml:15
+#: ui/components/ShareAction.qml:17 ui/components/ShareMenu.qml:15
+#, kde-format
+msgid "Share"
+msgstr "Dela"
+
+#: ui/android/ShareAction.qml:16 ui/components/ShareAction.qml:18
+#, kde-format
+msgid "Share the selected media"
+msgstr "Dela de markerade medierna"
+
+#: ui/ChannelPage.qml:37 ui/FeedPage.qml:47 ui/PlaylistPage.qml:35
+#: ui/SearchPage.qml:160 ui/settings/NetworkProxyPage.qml:44
+#, kde-format
+msgid "Proxy Settings"
+msgstr "Proxyinställningar"
+
+#: ui/ChannelPage.qml:46
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Open in Browser"
+msgstr "Öppna i webbläsare"
+
+#: ui/ChannelPage.qml:151
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Videos"
+msgstr "Videor"
+
+#: ui/ChannelPage.qml:157
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Playlists"
+msgstr "Spellistor"
+
+#: ui/ChannelPage.qml:188 ui/FeedPage.qml:59 ui/PlaylistPage.qml:55
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Videos"
+msgstr "Inga videor"
+
+#: ui/ChannelPage.qml:206 ui/Main.qml:251 ui/PlaylistsPage.qml:26
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Playlists"
+msgstr "Inga spellistor"
+
+#: ui/components/BottomNavBar.qml:70
+#, kde-format
+msgid "Videos"
+msgstr "Videor"
+
+#: ui/components/BottomNavBar.qml:82 ui/SearchPage.qml:16
+#, kde-format
+msgid "Search"
+msgstr "Sök"
+
+#: ui/components/BottomNavBar.qml:93 ui/videoplayer/VideoControls.qml:326
+#, kde-format
+msgid "Settings"
+msgstr "Inställningar"
+
+#: ui/components/BottomNavBar.qml:98 ui/components/Sidebar.qml:192
+#: ui/loginflow/WelcomePage.qml:84
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings"
+msgstr "Inställningar"
+
+#: ui/components/Comments.qml:97
+#, kde-format
+msgctxt "@action:button Load more comments"
+msgid "Load more"
+msgstr "Läs in fler"
+
+#: ui/components/Comments.qml:104
+#, kde-format
+msgctxt "@info"
+msgid "No comments"
+msgstr "Inga kommentarer"
+
+#: ui/components/PlaylistGridItem.qml:53
+#, kde-format
+msgid "%1 video"
+msgid_plural "%1 videos"
+msgstr[0] "%1 video"
+msgstr[1] "%1 videor"
+
+#: ui/components/ShareDialog.qml:33
+#, kde-format
+msgid "Sharing failed"
+msgstr "Delning misslyckades"
+
+#: ui/components/Sidebar.qml:127
+#, kde-format
+msgid "Trending"
+msgstr "Trender"
+
+#: ui/components/Sidebar.qml:157 ui/PlaylistsPage.qml:13
+#, kde-format
+msgid "Playlists"
+msgstr "Spellistor"
+
+#: ui/components/Sidebar.qml:172
+#, kde-format
+msgid "History"
+msgstr "Historik"
+
+#: ui/components/Sidebar.qml:189
+#, kde-format
+msgctxt "@action:button Open settings dialog"
+msgid "Settings"
+msgstr "Inställningar"
+
+#: ui/components/SourceSwitcher.qml:53 ui/settings/SourcesPage.qml:63
+#, kde-format
+msgid "Invidious"
+msgstr "Stötande"
+
+#: ui/components/SourceSwitcher.qml:55 ui/settings/SourcesPage.qml:65
+#, kde-format
+msgid "PeerTube"
+msgstr "PeerTube"
+
+#: ui/components/SourceSwitcher.qml:57 ui/settings/SourcesPage.qml:67
+#, kde-format
+msgid "Piped"
+msgstr "Piped"
+
+#: ui/components/SourceSwitcher.qml:72
+#: ui/components/SourceSwitcherDialog.qml:28
+#, kde-format
+msgid "Switch Source"
+msgstr "Byt källa"
+
+#: ui/components/SourceSwitcherDialog.qml:55
+#, kde-format
+msgid "Add Source"
+msgstr "Lägg till källa"
+
+#: ui/components/SourceSwitcherDialog.qml:59
+#, kde-format
+msgid "Add a new video source"
+msgstr "Lägg till en ny videokälla"
+
+#: ui/components/SubscriptionButton.qml:61
+#, kde-format
+msgctxt ""
+"@action:button Unsubscribe to this channel, %1 is the sub count if provided"
+msgid "Unsubscribe%1"
+msgstr "Säg upp prenumeration %1"
+
+#: ui/components/SubscriptionButton.qml:63
+#, kde-format
+msgctxt ""
+"@action:button Subscribe to this channel, %1 is the sub count if provided"
+msgid "Subscribe%1"
+msgstr "Prenumerera %1"
+
+#: ui/components/SubscriptionButton.qml:73
+#, kde-format
+msgid "Please log in to subscribe to channels."
+msgstr "Logga in för att prenumerera på kanaler."
+
+#: ui/components/VideoGridItem.qml:72
+#, kde-format
+msgctxt "Short label for a livestream that's live"
+msgid "Live"
+msgstr "Live"
+
+#: ui/components/VideoGridItem.qml:79
+#, kde-format
+msgctxt "Short label for a short video"
+msgid "Short"
+msgstr "Kort"
+
+#: ui/components/VideoGridItem.qml:157 ui/components/VideoListItem.qml:148
+#, kde-format
+msgid "No views"
+msgstr "Inga visningar"
+
+#: ui/components/VideoGridItem.qml:159 ui/components/VideoListItem.qml:150
+#: ui/videoplayer/VideoPlayer.qml:428
+#, kde-format
+msgid "%1 views"
+msgstr "%1 visningar"
+
+#: ui/components/VideoGridItem.qml:162
+#, kde-format
+msgid "<i>live now</i>"
+msgstr "<i>live nu</i>"
+
+#: ui/components/VideoListItem.qml:160
+#, kde-format
+msgid " • %1"
+msgstr " • %1"
+
+#: ui/components/VideoMenu.qml:33
+#, kde-format
+msgid "Play Now"
+msgstr "Spela nu"
+
+#: ui/components/VideoMenu.qml:33
+#, kde-format
+msgid "Play"
+msgstr "Spela"
+
+#: ui/components/VideoMenu.qml:43
+#, kde-format
+msgid "Play Next"
+msgstr "Spela nästa"
+
+#: ui/components/VideoMenu.qml:52
+#, kde-format
+msgid "Play in Picture-in-Picture"
+msgstr "Spela med bild-i-bild"
+
+#: ui/components/VideoMenu.qml:67
+#, kde-format
+msgid "Mark as Unwatched"
+msgstr "Markera som inte visad"
+
+#: ui/components/VideoMenu.qml:67
+#, kde-format
+msgid "Mark as Watched"
+msgstr "Markera som visad"
+
+#: ui/components/VideoMenu.qml:81
+#, kde-format
+msgid "Add to Playlist…"
+msgstr "Lägg till i spellista…"
+
+#: ui/components/VideoMenu.qml:88
+#, kde-format
+msgid "Remove from Playlist"
+msgstr "Ta bort från spellista"
+
+#: ui/FeedPage.qml:34
+#, kde-format
+msgctxt "@info:status Network status"
+msgid "Failed to contact server: %1. Please check your proxy settings."
+msgstr "Misslyckades kontakta server: %1. Kontrollera proxyinställningarna."
+
+#: ui/loginflow/AddInvidiousPage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Invidious Source"
+msgstr "Lägg till Invidious-källa"
+
+#: ui/loginflow/AddPeerTubePage.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Add PeerTube Source"
+msgstr "Lägg till PeerTube-källa"
+
+#: ui/loginflow/AddPipedPage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Piped Source"
+msgstr "Lägg till Piped-källa"
+
+#: ui/loginflow/InstancesPage.qml:42
+#, kde-format
+msgid "Search or enter URL…"
+msgstr "Sök efter eller ange webbadress…"
+
+#: ui/loginflow/InstancesPage.qml:57
+#, kde-format
+msgid "Custom Server"
+msgstr "Egen server"
+
+#: ui/loginflow/InstancesPage.qml:67
+#, kde-format
+msgid "Public Servers"
+msgstr "Öppna servrar"
+
+#: ui/loginflow/InstancesPage.qml:98
+#, kde-format
+msgid "No Public Servers"
+msgstr "inga öppna servrar"
+
+#: ui/loginflow/InstancesPage.qml:99
+#, kde-format
+msgid "Enter a server URL manually in the search field."
+msgstr "Skriv in serverwebbadress manuellt i sökfältet."
+
+#: ui/loginflow/SelectSourcePage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Add a Video Source"
+msgstr "Lägg till en videokälla"
+
+#: ui/loginflow/SelectSourcePage.qml:39
+#, kde-format
+msgid "Visit Website"
+msgstr "Besök webbplats"
+
+#: ui/loginflow/SelectSourcePage.qml:62
+#, kde-format
+msgid "Add Invidious Source"
+msgstr "Lägg till Invidious-källa"
+
+#: ui/loginflow/SelectSourcePage.qml:63 ui/loginflow/SelectSourcePage.qml:95
+#, kde-format
+msgid "Watch YouTube videos"
+msgstr "Titta på YouTube-videor"
+
+#: ui/loginflow/SelectSourcePage.qml:78
+#, kde-format
+msgid "Add PeerTube Source"
+msgstr "Lägg till PeerTube-källa"
+
+#: ui/loginflow/SelectSourcePage.qml:79
+#, kde-format
+msgid "Watch PeerTube videos"
+msgstr "Titta på PeerTube-videor"
+
+#: ui/loginflow/SelectSourcePage.qml:94
+#, kde-format
+msgid "Add Piped Source"
+msgstr "Lägg till Piped-källa"
+
+#: ui/loginflow/WelcomePage.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Welcome"
+msgstr "Välkommen"
+
+#: ui/loginflow/WelcomePage.qml:45
+#, kde-format
+msgctxt "@info"
+msgid "PlasmaTube"
+msgstr "PlasmaTube"
+
+#: ui/loginflow/WelcomePage.qml:54
+#, kde-format
+msgctxt "@info"
+msgid "Watch YouTube and PeerTube videos."
+msgstr "Titta på YouTube- och PeerTube-videor."
+
+#: ui/loginflow/WelcomePage.qml:68
+#, kde-format
+msgctxt "@action:button"
+msgid "Add a Video Source"
+msgstr "Lägg till en videokälla"
+
+#: ui/loginflow/WelcomePage.qml:82
+#, kde-format
+msgctxt "@action:button Application settings"
+msgid "Settings"
+msgstr "Inställningar"
+
+#: ui/LoginPage.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Log in"
+msgstr "Logga in"
+
+#: ui/LoginPage.qml:67
+#, kde-format
+msgid "Username"
+msgstr "Användarnamn"
+
+#: ui/LoginPage.qml:81 ui/settings/NetworkProxyPage.qml:90
+#, kde-format
+msgid "Password"
+msgstr "Lösenord"
+
+#: ui/LoginPage.qml:96
+#, kde-format
+msgid "Log in"
+msgstr "Logga in"
+
+#: ui/LoginPage.qml:104
+#, kde-format
+msgid "Username must not be empty!"
+msgstr "Användarnamnet får inte vara tomt."
+
+#: ui/LoginPage.qml:109
+#, kde-format
+msgid "Password must not be empty!"
+msgstr "Lösenordet får inte vara tomt."
+
+#: ui/Main.qml:221
+#, kde-format
+msgctxt "@title"
+msgid "Add to Playlist"
+msgstr "Lägg till i spellista"
+
+#: ui/PlaylistPage.qml:42
+#, kde-format
+msgctxt "@action:button Play the playlist"
+msgid "Play"
+msgstr "Spela"
+
+#: ui/SearchPage.qml:88
+#, kde-format
+msgid "Sort By:"
+msgstr "Sortera enligt:"
+
+#: ui/SearchPage.qml:92
+#, kde-format
+msgid "Rating"
+msgstr "Betyg"
+
+#: ui/SearchPage.qml:104
+#, kde-format
+msgid "Relevance"
+msgstr "Relevans"
+
+#: ui/SearchPage.qml:117
+#, kde-format
+msgid "Upload Date"
+msgstr "Uppladdningsdatum"
+
+#: ui/SearchPage.qml:129
+#, kde-format
+msgid "View Count"
+msgstr "Antal visningar"
+
+#: ui/SearchPage.qml:175
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Results"
+msgstr "Inga resultat"
+
+#: ui/settings/AccountCard.qml:22
+#, kde-format
+msgid "Currently logged in as %1."
+msgstr "För närvarande inloggad som %1."
+
+#: ui/settings/AccountCard.qml:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Log out"
+msgstr "Logga ut"
+
+#: ui/settings/AccountCard.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Log in"
+msgstr "Logga in"
+
+#: ui/settings/AccountCard.qml:45
+#, kde-format
+msgid "Subscribe to channels, keep track of watched videos and more."
+msgstr "Prenumerera på kanaler, håll reda på sedda videor med mera."
+
+#: ui/settings/BaseSourcePage.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Source"
+msgstr "Redigera källa"
+
+#: ui/settings/BaseSourcePage.qml:20
+#, kde-format
+msgid "Remove Source…"
+msgstr "Ta bort källa…"
+
+#: ui/settings/BaseSourcePage.qml:21
+#, kde-format
+msgid "Cannot remove the only source."
+msgstr "Kan inte ta bort den enda källan."
+
+#: ui/settings/BaseSourcePage.qml:32
+#, kde-format
+msgctxt "@title"
+msgid "Remove Source"
+msgstr "Ta bort källa"
+
+#: ui/settings/BaseSourcePage.qml:33
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to remove this source?"
+msgstr "Är du säker på att du vill ta bort källan?"
+
+#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsPage.qml:15
+#, kde-format
+msgid "General"
+msgstr "Allmänt"
+
+#: ui/settings/GeneralPage.qml:22
+#, kde-format
+msgid "Preferred Video Quality"
+msgstr "Föredragen videokvalitet"
+
+#: ui/settings/GeneralPage.qml:23
+#, kde-format
+msgid ""
+"This selected quality will be used if available, otherwise the highest "
+"available quality is used."
+msgstr ""
+"Den valda kvaliteten används om den är tillgänglig, annars används den "
+"högsta tillgängliga kvaliteten."
+
+#: ui/settings/GeneralPage.qml:29
+#, kde-format
+msgctxt "@info video resolution"
+msgid "2160p"
+msgstr "2160p"
+
+#: ui/settings/GeneralPage.qml:33
+#, kde-format
+msgctxt "@info video resolution"
+msgid "1440p"
+msgstr "1440p"
+
+#: ui/settings/GeneralPage.qml:37
+#, kde-format
+msgctxt "@info video resolution"
+msgid "1080p"
+msgstr "1080p"
+
+#: ui/settings/GeneralPage.qml:41
+#, kde-format
+msgctxt "@info video resolution"
+msgid "720p"
+msgstr "720p"
+
+#: ui/settings/GeneralPage.qml:45
+#, kde-format
+msgctxt "@info video resolution"
+msgid "480p"
+msgstr "480p"
+
+#: ui/settings/GeneralPage.qml:49
+#, kde-format
+msgctxt "@info video resolution"
+msgid "360p"
+msgstr "360p"
+
+#: ui/settings/GeneralPage.qml:53
+#, kde-format
+msgctxt "@info video resolution"
+msgid "240p"
+msgstr "240p"
+
+#: ui/settings/GeneralPage.qml:57
+#, kde-format
+msgctxt "@info video resolution"
+msgid "144p"
+msgstr "144p"
+
+#: ui/settings/GeneralPage.qml:75
+#, kde-format
+msgctxt "@option:check Hide short-form videos"
+msgid "Hide Shorts"
+msgstr "Dölj kortvideor"
+
+#: ui/settings/GeneralPage.qml:76
+#, kde-format
+msgid "Hide short-form videos designed for viewing on a mobile device."
+msgstr "Dölj korta videor utformade för visning på en mobil."
+
+#: ui/settings/GeneralPage.qml:93
+#, kde-format
+msgctxt "@option:check"
+msgid "Check for sponsored segments"
+msgstr "Sök efter sponsrade segment"
+
+#: ui/settings/GeneralPage.qml:94
+#, kde-format
+msgid ""
+"Show a notification when a community-submitted segment (typically a "
+"sponsorship) is in the video. This feature requires contacting a 3rd-party "
+"service."
+msgstr ""
+"Visa en underrättelse när ett allmänt insänt segment (typiskt en sponsring) "
+"finns i videon. Funktionen kräver att en tredjepartstjänst kontaktas."
+
+#: ui/settings/GeneralPage.qml:111
+#, kde-format
+msgctxt "@option:check"
+msgid "Skip sponsored segments"
+msgstr "Hoppa över sponsrade segment"
+
+#: ui/settings/GeneralPage.qml:112
+#, kde-format
+msgid "Automatically skip sponsored segments in the video."
+msgstr "Hoppa automatiskt över sponsrade delar av videon."
+
+#: ui/settings/InvidiousSourcePage.qml:15 ui/settings/PeerTubeSourcePage.qml:11
+#: ui/settings/PipedSourcePage.qml:11
+#, kde-format
+msgid "Account"
+msgstr "Konto"
+
+#: ui/settings/InvidiousSourcePage.qml:37
+#, kde-format
+msgid "Preferences"
+msgstr "Inställningar"
+
+#: ui/settings/InvidiousSourcePage.qml:42
+#, kde-format
+msgid "Autoplay videos"
+msgstr "Spela videor automatiskt"
+
+#: ui/settings/InvidiousSourcePage.qml:43
+#, kde-format
+msgid ""
+"Whether to start playing videos immediately, or wait until the play button "
+"is pressed."
+msgstr ""
+"Om videor ska börja spelas upp omedelbart eller vänta tills "
+"uppspelningsknappen används."
+
+#: ui/settings/InvidiousSourcePage.qml:58
+#, kde-format
+msgid "Default Page"
+msgstr "Förvald sida"
+
+#: ui/settings/InvidiousSourcePage.qml:59
+#, kde-format
+msgid "The first page to load when switching to this source."
+msgstr "Den första sidan att läsa in vid byte till den här källan."
+
+#: ui/settings/InvidiousSourcePage.qml:64
+#, kde-format
+msgctxt "@info Search page"
+msgid "Search"
+msgstr "Sök"
+
+#: ui/settings/InvidiousSourcePage.qml:68
+#, kde-format
+msgctxt "@info Trending page"
+msgid "Trending"
+msgstr "Populära"
+
+#: ui/settings/InvidiousSourcePage.qml:72
+#, kde-format
+msgctxt "@info Subscriptions page"
+msgid "Subscriptions"
+msgstr "Prenumerationer"
+
+#: ui/settings/InvidiousSourcePage.qml:76
+#, kde-format
+msgctxt "@info Playlists page"
+msgid "Playlists"
+msgstr "Spellistor"
+
+#: ui/settings/NetworkProxyPage.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Network Proxy"
+msgstr "Nätverksproxy"
+
+#: ui/settings/NetworkProxyPage.qml:26
+#, kde-format
+msgid "System Default"
+msgstr "Systemstandard"
+
+#: ui/settings/NetworkProxyPage.qml:36
+#, kde-format
+msgid "HTTP"
+msgstr "HTTP"
+
+#: ui/settings/NetworkProxyPage.qml:52
+#, kde-format
+msgid "Host"
+msgstr "Värddator"
+
+#: ui/settings/NetworkProxyPage.qml:63
+#, kde-format
+msgid "Port"
+msgstr "Port"
+
+#: ui/settings/NetworkProxyPage.qml:82
+#, kde-format
+msgid "User"
+msgstr "Användare"
+
+#: ui/settings/NetworkProxyPage.qml:106
+#, kde-format
+msgid "Apply"
+msgstr "Verkställ"
+
+#: ui/settings/SettingsPage.qml:21 ui/settings/SourcesPage.qml:17
+#, kde-format
+msgid "Sources"
+msgstr "Källor"
+
+#: ui/settings/SettingsPage.qml:27
+#, kde-format
+msgid "Network Proxy"
+msgstr "Nätverksproxy"
+
+#: ui/settings/SettingsPage.qml:33
+#, kde-format
+msgid "About PlasmaTube"
+msgstr "Om PlasmaTube"
+
+#: ui/settings/SettingsPage.qml:39
+#, kde-format
+msgid "About KDE"
+msgstr "Om KDE"
+
+#: ui/settings/SourcesPage.qml:21
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Source…"
+msgstr "Lägg till källa…"
+
+#: ui/SubscriptionListPage.qml:24
+#, kde-format
+msgctxt "@title:window List of subscribed channels"
+msgid "Subscribed Channels"
+msgstr "Prenumererade kanaler"
+
+#: ui/SubscriptionListPage.qml:33
+#, kde-format
+msgid "Importing Completed"
+msgstr "Import färdig"
+
+#: ui/SubscriptionListPage.qml:33
+#, kde-format
+msgid "Exporting Completed"
+msgstr "Export färdig"
+
+#: ui/SubscriptionListPage.qml:36
+#, kde-format
+msgid "Imported %1 new subscription."
+msgid_plural "Imported %1 new subscriptions."
+msgstr[0] "Importerade %1 ny prenumeration."
+msgstr[1] "Importerade %1 nya prenumerationer."
+
+#: ui/SubscriptionListPage.qml:38
+#, kde-format
+msgid "All imported channels were already subscribed to."
+msgstr "Alla importerade kanaler har redan prenumerationer."
+
+#: ui/SubscriptionListPage.qml:41
+#, kde-format
+msgid "Exported %1 subscription."
+msgid_plural "Exported %1 subscriptions."
+msgstr[0] "Exporterade %1 prenumeration."
+msgstr[1] "Exporterade %1 prenumerationer."
+
+#: ui/SubscriptionListPage.qml:50
+#, kde-format
+msgctxt "@title:window Error while import/export"
+msgid "Error"
+msgstr "Fel"
+
+#: ui/SubscriptionListPage.qml:58
+#, kde-format
+msgctxt "@action:button Import subscriptions"
+msgid "Import…"
+msgstr "Importera…"
+
+#: ui/SubscriptionListPage.qml:63
+#, kde-format
+msgctxt "@title:window Import the OPML file"
+msgid "Import OPML Subscriptions"
+msgstr "Importera OPML-prenumerationer"
+
+#: ui/SubscriptionListPage.qml:64
+#, kde-format
+msgctxt "@action:button Import the OPML file"
+msgid "Import"
+msgstr "Importera"
+
+#: ui/SubscriptionListPage.qml:69
+#, kde-format
+msgctxt "@action:button Export subscriptions"
+msgid "Export…"
+msgstr "Exportera..."
+
+#: ui/SubscriptionListPage.qml:74
+#, kde-format
+msgctxt "@title:window Export the OPML file"
+msgid "Export OPML Subscriptions"
+msgstr "Exportera OPML-prenumerationer"
+
+#: ui/SubscriptionListPage.qml:75
+#, kde-format
+msgctxt "@action:button Export the OPML file"
+msgid "Export"
+msgstr "Exportera"
+
+#: ui/SubscriptionListPage.qml:102
+#, kde-format
+msgid "Importing…"
+msgstr "Importerar…"
+
+#: ui/SubscriptionListPage.qml:102
+#, kde-format
+msgid "Exporting…"
+msgstr "Exporterar…"
+
+#: ui/SubscriptionListPage.qml:177
+#, kde-format
+msgid "No channels"
+msgstr "Inga kanaler"
+
+#: ui/SubscriptionsPage.qml:12
+#, kde-format
+msgctxt "@action:button View subscribed channels"
+msgid "Subscribed Channels"
+msgstr "Kanaler med prenumeration"
+
+#: ui/TrendingPage.qml:15
+#, kde-format
+msgctxt "@title Trending videos"
+msgid "Trending"
+msgstr "Populära"
+
+#: ui/videoplayer/PictureInPictureVideo.qml:14
+#, kde-format
+msgid "Picture in Picture"
+msgstr "Bild-i-bild"
+
+#: ui/videoplayer/VideoControls.qml:106
+#, kde-format
+msgctxt "@action:button"
+msgid "Video settings"
+msgstr "Videoinställningar"
+
+#: ui/videoplayer/VideoControls.qml:139
+#, kde-format
+msgctxt "@action:button"
+msgid "Seek backward"
+msgstr "Sök bakåt"
+
+#: ui/videoplayer/VideoControls.qml:181
+#, kde-format
+msgctxt "@action:button"
+msgid "Play"
+msgstr "Spela"
+
+#: ui/videoplayer/VideoControls.qml:226
+#, kde-format
+msgctxt "@action:button"
+msgid "Seek forward"
+msgstr "Sök framåt"
+
+#: ui/videoplayer/VideoControls.qml:269
+#, kde-format
+msgctxt "@action:button"
+msgid "Fullscreen"
+msgstr "Fullskärm"
+
+#: ui/videoplayer/VideoControls.qml:296
+#, kde-format
+msgctxt "@action:button"
+msgid "Picture-in-picture"
+msgstr "Bild-i-bild"
+
+#: ui/videoplayer/VideoPlayer.qml:112
+#, kde-format
+msgctxt "@action:button"
+msgid "Hide player"
+msgstr "Dölj spelare"
+
+#: ui/videoplayer/VideoPlayer.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Add to Playlist…"
+msgstr "Lägg till i spellista…"
+
+#: ui/videoplayer/VideoPlayer.qml:181
+#, kde-format
+msgctxt "@info"
+msgid "Error Loading Video"
+msgstr "Fel vid inläsning av video"
+
+#: ui/videoplayer/VideoPlayer.qml:186
+#, kde-format
+msgctxt "@action:button"
+msgid "Open in Browser"
+msgstr "Öppna webbläsare"
+
+#: ui/videoplayer/VideoPlayer.qml:339
+#, kde-format
+msgid "Copy Video URL"
+msgstr "Kopiera videowebbadress"
+
+#: ui/videoplayer/VideoPlayer.qml:347
+#, kde-format
+msgid "Video Statistics"
+msgstr "Videostatistik"
+
+#: ui/videoplayer/VideoPlayer.qml:436
+#, kde-format
+msgid "%1 Likes"
+msgstr "%1 gillade"
+
+#: ui/videoplayer/VideoPlayer.qml:447
+#, kde-format
+msgctxt "@info"
+msgid "No description was set for this video."
+msgstr "Ingen beskrivning angiven för videon."
+
+#: ui/videoplayer/VideoPlayer.qml:487
+#, kde-format
+msgid "Comments"
+msgstr "Kommentarer"
+
+#: ui/videoplayer/VideoPlayer.qml:518
+#, kde-format
+msgid "Recommended"
+msgstr "Rekommenderade"
+
+#: ui/videoplayer/VideoPlayer.qml:524
+#, kde-format
+msgctxt "@info"
+msgid "No recommended videos"
+msgstr "Inga rekommenderade videor"
+
+#: ui/videoplayer/VideoPlayer.qml:610
+#, kde-format
+msgid "The sponsored segment of the video has been skipped"
+msgstr "De sponsrade delarna i videon har hoppats över"
+
+#: ui/videoplayer/VideoPlayer.qml:618
+#, kde-format
+msgid "This segment of the video is sponsored"
+msgstr "Den här delen av videon är sponsrad"
+
+#: ui/videoplayer/VideoPlayer.qml:639
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip"
+msgstr "Hoppa över"
+
+#: ui/videoplayer/VideoQueueView.qml:35
+#, kde-format
+msgid "Queue"
+msgstr "Köa"
+
+#: ui/videoplayer/VideoQueueView.qml:44
+#, kde-format
+msgctxt "@action:button Clear playlist"
+msgid "Clear"
+msgstr "Rensa"
+
+#: ui/videoplayer/VideoQueueView.qml:81
+#, kde-format
+msgid "Loading…"
+msgstr "Läser in…"
+
+#~ msgid "Popular"
+#~ msgstr "Populära"
+
+#~ msgid "Select a instance"
+#~ msgstr "Välj en instans"
+
+#~ msgid "invidious.io"
+#~ msgstr "invidious.io"
+
+#~ msgid "No public instances found."
+#~ msgstr "Inga öppna instanser hittades."
+
+#~ msgid "joinpeertube.org"
+#~ msgstr "joinpeertube.org"
+
+#~ msgid "pipedapi.kavin.rocks"
+#~ msgstr "pipedapi.kavin.rocks"
+
+#~ msgctxt "Add instance"
+#~ msgid "Add %1"
+#~ msgstr "Lägg till %1"
+
+#~ msgid "Welcome to PlasmaTube"
+#~ msgstr "Välkommen till PlasmaTube"
+
+#~ msgid "PlasmaTube requires at least one video source."
+#~ msgstr "PlasmaTube kräver minst en videokälla."
+
+#, fuzzy
+#~| msgid "• %1 views • %2"
+#~ msgid "%1 views • %2"
+#~ msgstr "• %1 visningar • %2"
+
+#~ msgid "© Linus Jahn"
+#~ msgstr "© Linus Jahn"
+
+#~ msgid "Sign in"
+#~ msgstr "Logga in"
+
+#, fuzzy
+#~| msgid "Successfully logged in as %1."
+#~ msgid "Successfully logged in!"
+#~ msgstr "Loggade in som %1 med lyckat resultat."
+
+#~ msgid " • %1 views"
+#~ msgstr " • %1 visningar"
+
+#~ msgid "Log in to an Invidious Account"
+#~ msgstr "Logga in på ett Invidious-konto"
+
+#~ msgid "Instance Url"
+#~ msgstr "Instanswebbadress"
+
+#~ msgid "Instance URL must not be empty!"
+#~ msgstr "Instanswebbadressen får inte vara tom."
+
+#~ msgid "Instance"
+#~ msgstr "Instans"
+
+#~ msgid "Trending Gaming"
+#~ msgstr "Speltrender"
+
+#~ msgid "Trending Movies"
+#~ msgstr "Filmtrender"
+
+#~ msgid "Trending Music"
+#~ msgstr "Musiktrender"
+
+#~ msgid "Trending News"
+#~ msgstr "Nyhetstrender"
+
+#~ msgid ""
+#~ "Please visit the website to register with an invidious instance.\n"
+#~ "There is currently no API for registering."
+#~ msgstr ""
+#~ "Besök webbplatsen för att registrera med en stötande instans.\n"
+#~ "För närvarande finns inget programmeringsgränssnitt för att registrera "
+#~ "sig."
+
+#, fuzzy
+#~| msgid "Currently logged in as %1."
+#~ msgid "Currently logged in as:"
+#~ msgstr "För närvarande inloggad som %1."
+
+#~ msgid "Open Account Settings"
+#~ msgstr "Visa kontoinställningar"
+
+#~ msgid "Restore"
+#~ msgstr "Återställ"

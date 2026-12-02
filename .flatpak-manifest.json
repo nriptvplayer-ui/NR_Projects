@@ -1,0 +1,92 @@
+{
+    "id": "org.kde.plasmatube",
+    "runtime": "org.kde.Platform",
+    "runtime-version": "6.11",
+    "sdk": "org.kde.Sdk",
+    "command": "plasmatube",
+    "tags": [
+        "nightly"
+    ],
+    "desktop-file-name-suffix": " (Nightly)",
+    "finish-args": [
+        "--share=ipc",
+        "--share=network",
+        "--socket=fallback-x11",
+        "--socket=wayland",
+        "--device=dri",
+        "--socket=pulseaudio"
+    ],
+    "separate-locales": false,
+    "cleanup": [
+        "*.a",
+        "*.la",
+        "/doc",
+        "/docs",
+        "/include",
+        "/lib/cmake",
+        "/lib/pkgconfig",
+        "/lib/x86_64-linux-gnu/cmake",
+        "/lib/x86_64-linux-gnu/pkgconfig",
+        "/man",
+        "/share/cmake",
+        "/share/doc",
+        "/share/man",
+        "/share/pkgconfig"
+    ],
+    "modules": [
+        "flatpak/kirigami-addons.json",
+        "flatpak/mpv.json",
+        "flatpak/python3-yt-dlp.json",
+        {
+            "name": "mpvqt",
+            "buildsystem": "cmake-ninja",
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://download.kde.org/stable/mpvqt/mpvqt-1.2.0.tar.xz",
+                    "sha256": "8660ad79c0d60fed77f29b36e1742841466af5405de702c81a121e6eeb625ebb",
+                    "x-checker-data": {
+                        "type": "anitya",
+                        "project-id": 370634,
+                        "stable-only": true,
+                        "url-template": "https://download.kde.org/stable/mpvqt/mpvqt-$version.tar.xz"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "qtkeychain",
+            "buildsystem": "cmake-ninja",
+            "config-opts": [
+                "-DBUILD_WITH_QT6=ON",
+                "-DCMAKE_INSTALL_LIBDIR=/app/lib",
+                "-DLIB_INSTALL_DIR=/app/lib",
+                "-DBUILD_TRANSLATIONS=NO"
+            ],
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://github.com/frankosterfeld/qtkeychain/archive/refs/tags/0.14.1.tar.gz",
+                    "sha256": "afb2d120722141aca85f8144c4ef017bd74977ed45b80e5d9e9614015dadd60c"
+                }
+            ]
+        },
+        {
+            "name": "plasmatube",
+            "buildsystem": "cmake-ninja",
+            "builddir": true,
+            "sources": [
+                {
+                    "type": "dir",
+                    "path": ".",
+                    "skip": [
+                        ".git"
+                    ]
+                }
+            ],
+            "config-opts": [
+                "-DPLASMATUBE_FLATPAK=ON"
+            ]
+        }
+    ]
+}

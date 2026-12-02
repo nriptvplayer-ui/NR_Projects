@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1148"/>
+      <stop offset="0.55" stop-color="#3a1275"/>
+      <stop offset="1" stop-color="#0b0824"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="0.5" stop-color="#7c4dff"/>
+      <stop offset="1" stop-color="#ff2d95"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe259"/>
+      <stop offset="0.5" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff2d55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#ff4fa3" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#7c4dff"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#glow)"/>
+  <rect x="14" y="14" width="228" height="228" rx="50" fill="none" stroke="url(#ring)" stroke-width="5"/>
+  <circle cx="128" cy="116" r="74" fill="#0b0824" fill-opacity="0.55" stroke="url(#ring)" stroke-width="6"/>
+  <path d="M108 78 L108 154 Q108 162 115 158 L175 121 Q182 116 175 111 L115 74 Q108 70 108 78 Z" fill="url(#play)"/>
+  <path d="M112 84 L112 100 L146 112 Z" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="40" y="196" width="176" height="36" rx="18" fill="#0b0824" stroke="url(#badge)" stroke-width="3"/>
+  <text x="128" y="222" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-weight="800" font-size="24" letter-spacing="2" fill="#ffffff">NR <tspan fill="#00e5ff">MAX</tspan></text>
+</svg>

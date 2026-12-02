@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile arg="true" />
+  <group name="General">
+    <entry name="HideShorts" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="UseSponsorBlock" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="SkipSponsorBlock" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="PreferredVideoQuality" type="Enum">
+      <choices>
+        <choice name="Q2160">
+        </choice>
+        <choice name="Q1440">
+        </choice>
+        <choice name="Q1080">
+        </choice>
+        <choice name="Q720">
+        </choice>
+        <choice name="Q480">
+        </choice>
+        <choice name="Q360">
+        </choice>
+        <choice name="Q240">
+        </choice>
+        <choice name="Q144">
+        </choice>
+      </choices>
+      <default>Q720</default>
+    </entry>
+  </group>
+  <group name="Developer">
+    <entry name="SponsorBlockServer" type="String">
+      <default>sponsor.ajay.app</default>
+    </entry>
+  </group>
+  <group name="NetworkProxy">
+    <entry name="ProxyType" type="Enum">
+      <label>The type of proxy used by the application.</label>
+      <choices>
+        <choice name="System">
+          <label>System Default</label>
+        </choice>
+        <choice name="HTTP">
+          <label>HTTP</label>
+        </choice>
+      </choices>
+      <default>System</default>
+    </entry>
+    <entry name="ProxyHost" type="String">
+      <label>IP or hostname of the proxy</label>
+      <default>127.0.0.1</default>
+    </entry>
+    <entry name="ProxyPort" type="int">
+      <label>The port number of the proxy</label>
+      <default>1080</default>
+    </entry>
+    <entry name="ProxyUser" type="String">
+      <label>The user of the proxy</label>
+      <default></default>
+    </entry>
+    <entry name="ProxyPassword" type="Password">
+      <label>The password of the proxy</label>
+      <default></default>
+    </entry>
+  </group>
+</kcfg>
